@@ -31,21 +31,28 @@ print("normal 且可算", sum(1 for f, pr in calcable if f["availability"] == "n
 
 # 第1页校验
 print("\n== 原图第1页14款校验 ==")
-by_name = {}
-for f, pr in rows:
-    by_name.setdefault(f["name_zh"], (f, pr))
-ok = 0
-with open(ROOT / "research/page1-verification.csv", encoding="utf-8-sig") as fh:
-    for r in csv.DictReader(fh):
-        name = r["成品"]
-        f, pr = by_name[name]
-        exp_cost, exp_sell = int(r["材料价_重算"]), int(r["成品售价_核对"])
-        exp_diff, exp_rate = int(r["差价_重算"]), r["利润率_重算"]
-        got_rate = f"{pr[2]*100:.2f}".rstrip("0").rstrip(".") + "%"
-        good = pr[0] == exp_cost and f["sell_price"] == exp_sell and pr[1] == exp_diff
-        ok += good
-        print(f"{'PASS' if good else 'FAIL'} {name}: 材料价{pr[0]}/{exp_cost} 售价{f['sell_price']}/{exp_sell} 差价{pr[1]}/{exp_diff} 利润率{got_rate}/{exp_rate}")
-print(f"第1页 {ok}/14 通过")
+page1_csv = ROOT / "research/page1-verification.csv"
+if page1_csv.exists():
+    by_name = {}
+    for f, pr in rows:
+        by_name.setdefault(f["name_zh"], (f, pr))
+    ok = 0
+    total = 0
+    with open(page1_csv, encoding="utf-8-sig") as fh:
+        for r in csv.DictReader(fh):
+            total += 1
+            name = r["成品"]
+            f, pr = by_name[name]
+            exp_cost, exp_sell = int(r["材料价_重算"]), int(r["成品售价_核对"])
+            exp_diff, exp_rate = int(r["差价_重算"]), r["利润率_重算"]
+            got_rate = f"{pr[2]*100:.2f}".rstrip("0").rstrip(".") + "%"
+            good = pr[0] == exp_cost and f["sell_price"] == exp_sell and pr[1] == exp_diff
+            ok += good
+            print(f"{'PASS' if good else 'FAIL'} {name}: 材料价{pr[0]}/{exp_cost} 售价{f['sell_price']}/{exp_sell} 差价{pr[1]}/{exp_diff} 利润率{got_rate}/{exp_rate}")
+    print(f"第1页 {ok}/{total} 通过")
+    assert ok == total, f"第1页校验存在失败项: {ok}/{total}"
+else:
+    print("（跳过：未包含本地 research/page1-verification.csv）")
 
 # 1.2 倍占比（售价与材料价*1.2 相差 <=1 碎钱，容四舍五入）
 near = [(f, pr) for f, pr in calcable if abs(f["sell_price"] - pr[0] * 1.2) <= 1]
@@ -93,3 +100,4 @@ for f, pr in rows:
             why.append("材料缺价:" + ",".join(missing))
         print(f"[{f['availability']}] {f['name_zh']} ({';'.join(why)})")
 print("\n材料缺价:", [n for n, m in mats.items() if m["sell_price"] is None])
+assert len(furn) > 0 and len(calcable) > 0, "家具母表或可算利润条目为空"
