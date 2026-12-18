@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<title>星布谷地利润实验室 · 家具制作收益</title>
+<meta name="description" content="星布谷地家具制作利润排行：按材料筛选（只用碎木、只用寒松木等），比较利润率、差价与多来源数据。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='54'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>🌿 星布谷地利润实验室</h1>
+  <p class="sub" id="sub">家具制作收益 · 利润率 =（成品售价 − 材料直卖价）÷ 材料直卖价 · 材料价为机会成本（昆虫/鱼按 1★、花卉按基础档）</p>
+  <p class="stats" id="stats"></p>
+  <nav class="tabs" role="tablist" aria-label="计算模块">
+    <button id="tabFurniture" type="button" role="tab" aria-selected="true" class="active">🪑 家具</button>
+    <button id="tabCooking" type="button" role="tab" aria-selected="false">🍳 料理</button>
+  </nav>
+</header>
+
+<section class="controls" id="furnitureControls">
+  <div class="row">
+    <input type="search" id="q" placeholder="搜索成品 / 材料 / 套组 / 取得方式…" aria-label="搜索">
+    <select id="category" aria-label="分类"><option value="">全部分类</option></select>
+    <select id="sort" aria-label="排序">
+      <option value="rate">按利润率</option>
+      <option value="diff">按单次差价</option>
+      <option value="perUnit">按每份材料差价</option>
+      <option value="cost">按材料价</option>
+      <option value="sell">按售价</option>
+    </select>
+    <button id="dir" title="切换升降序">↓ 高→低</button>
+    <label class="switch"><input type="checkbox" id="onlyNormal" checked> 只看正常可获得</label>
+    <label class="switch"><input type="checkbox" id="onlyCalc" checked> 只看可算利润</label>
+    <label class="switch"><input type="checkbox" id="showSources"> 显示来源对比</label>
+  </div>
+  <div class="row">
+    <select id="matMode" aria-label="材料筛选方式">
+      <option value="only">只用所选材料</option>
+      <option value="includeAll">包含全部所选材料</option>
+      <option value="includeAny">包含任一所选材料</option>
+      <option value="exclude">排除所选材料</option>
+    </select>
+    <input type="search" id="matInput" list="matList" placeholder="输入材料名，如 碎木、寒松木、铁矿石…" aria-label="选择材料">
+    <datalist id="matList"></datalist>
+    <button id="matAdd">＋ 加入筛选</button>
+    <span id="matChips" class="chips"></span>
+    <span id="matMsg" class="note" role="status"></span>
+  </div>
+  <div class="row presets" id="presets">
+    <span class="preset-label">快捷筛选：</span>
+    <button data-preset="all" class="active">不限</button>
+    <button data-preset="only:碎木">🪵 只用碎木</button>
+    <button data-preset="only:寒松木">❄️ 只用寒松木</button>
+    <button data-preset="tag:木材">只用木材类</button>
+    <button data-preset="single">单一材料配方</button>
+    <button data-preset="tag:矿石">⛏️ 只用矿石类</button>
+    <button data-preset="tag:花卉">🌸 只用花卉类</button>
+    <button data-preset="tag:昆虫">🦋 只用昆虫类</button>
+  </div>
+  <details class="inv-box" id="invBox">
+    <summary>🎒 手头材料试算（选填 1~5 样你刚刷到的材料，算能做几件与总差价）</summary>
+    <div class="row inv-row">
+      <input type="search" id="invMat" list="matList" placeholder="材料名，如 寒松木、碎木…" aria-label="手头材料名">
+      <input type="number" id="invQty" min="1" step="1" value="50" style="width:88px" aria-label="手头材料数量">
+      <button type="button" id="invAdd">＋ 加入库存</button>
+      <label class="switch"><input type="checkbox" id="onlyCraftable"> 只看手头够做</label>
+      <button type="button" id="invClear">清空库存</button>
+    </div>
+    <div id="invChips" class="chips"></div>
+    <span id="invMsg" class="note" role="status"></span>
+  </details>
+</section>
+
+<main id="furnitureMain">
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="家具制作收益排行表">
+  <table>
+    <thead>
+      <tr>
+        <th>#</th><th>成品</th><th>分类 / 套组</th><th>制作材料</th>
+        <th class="num">材料价</th><th class="num">售价</th><th class="num">差价</th><th class="num">利润率</th><th class="num">每份差价</th><th>标记</th><th id="invHead" class="num" hidden>手头可做 / 总差价</th><th id="srcHead" hidden>来源对比</th>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+  </div>
+  <p class="note" id="note"></p>
+</main>
+
+
+<section class="controls" id="cookingControls" hidden>
+  <div class="row">
+    <input type="search" id="cq" placeholder="搜索菜名 / 食材 / 增益…" aria-label="搜索料理">
+    <select id="ctool" aria-label="厨具"><option value="">全部厨具</option></select>
+    <select id="cprof" aria-label="熟练度">
+      <option value="100">入门 ×1.0</option>
+      <option value="110">掌握 ×1.1</option>
+      <option value="115" selected>熟练 ×1.15</option>
+      <option value="120">完美 ×1.2</option>
+    </select>
+    <select id="csort" aria-label="料理排序">
+      <option value="diff">按直卖利润</option>
+      <option value="rate">按直卖利润率</option>
+      <option value="star">按星订单利润</option>
+      <option value="strength">按回力气</option>
+      <option value="perDough">按力气/碎钱</option>
+      <option value="cost">按食材价</option>
+    </select>
+    <button id="cdir" title="切换升降序">↓ 高→低</button>
+    <label>星订单报酬 <input type="number" id="cstarReward" value="150" min="0" step="10" style="width:76px"></label>
+    <label>配送费 <input type="number" id="cstarFee" value="10" min="0" step="5" style="width:64px"></label>
+    <label>鱼/海鲜 <select id="cbioStar" aria-label="鱼海鲜星级">
+      <option value="1" selected>1★ ×1.0</option>
+      <option value="1.1">2★ ×1.1</option>
+      <option value="1.3">3★ ×1.3</option>
+    </select></label>
+    <label>菜市作物 <select id="ccropMult" aria-label="作物菜市倍率">
+      <option value="1" selected>基础 ×1.0</option>
+      <option value="0.5">低价 ×0.5</option>
+      <option value="0.8">偏低 ×0.8</option>
+      <option value="1.5">高价 ×1.5</option>
+      <option value="2">暴涨 ×2.0</option>
+    </select></label>
+    <label class="switch"><input type="checkbox" id="conlyNormal" checked> 只看已核验132道</label>
+  </div>
+  <div class="row">
+    <select id="cmatMode" aria-label="食材筛选方式">
+      <option value="includeAll">包含全部所选食材</option>
+      <option value="includeAny">包含任一所选食材</option>
+      <option value="exclude">排除所选食材</option>
+      <option value="only">只用所选食材</option>
+    </select>
+    <input type="search" id="cmatInput" list="cmatList" placeholder="输入食材名，如 鱼、海鲜、肉、小麦…" aria-label="选择食材">
+    <datalist id="cmatList"></datalist>
+    <button id="cmatAdd">＋ 加入筛选</button>
+    <span id="cmatChips" class="chips"></span>
+    <span id="cmatMsg" class="note" role="status"></span>
+  </div>
+  <div class="row presets" id="cpresets">
+    <span class="preset-label">快捷筛选：</span>
+    <button data-cpreset="all" class="active">不限</button>
+    <button data-cpreset="tag:鱼">🐟 只用鱼类槽</button>
+    <button data-cpreset="tag:海鲜">🦐 只用海鲜槽</button>
+    <button data-cpreset="noshop">🚫 不用商店食材</button>
+    <button data-cpreset="tag:水果">🍎 只用水果槽</button>
+    <button data-cpreset="single">单一品类</button>
+  </div>
+  <p class="note">利润口径：以 Ludens「最便宜食材组合」基础价为机会成本，商店肉/蛋/奶按买入 10 计（计入菜价仅 2）；售价=round(食材基础价总和×熟练度倍率)。作物当日菜市价、鱼/海鲜星级、梦幻果王实际价值都会改变实际利润；图鉴另有固定档价 10/20/50 口径，见审计报告。</p>
+</section>
+<main id="cookingMain" hidden>
+  <p class="count" id="ccount" aria-live="polite"></p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="料理收益排行表">
+  <table>
+    <thead><tr>
+      <th>#</th><th>菜名</th><th>食材槽位</th><th>最便宜组合</th>
+      <th class="num">食材价</th><th class="num">售价</th><th class="num">直卖利润</th>
+      <th class="num">星订单利润</th><th class="num">直卖利润率</th><th class="num">回力气</th><th class="num">力气/碎钱</th><th>标记</th>
+    </tr></thead>
+    <tbody id="ctbody"></tbody>
+  </table>
+  </div>
+  <p class="note" id="cnote"></p>
+</main>
+<footer>
+  <p id="footerText">非官方玩家工具，与米哈游/HoYoverse 无关。配方来自 GamesDB、售价/分类/取得方式来自木木家具图鉴、材料单价来自 BWiki 等（每条出处见 data/furniture.json 与 data/materials.json）；两库并集 319 条，重合 313 条。活动限定 / 唤舟 / 图鉴没算 / 可获得性未确认的配方默认不进榜，可关掉「只看正常可获得」查看。筛选条件会同步到网址，可直接分享链接。</p>
+</footer>
+
+<dialog id="matLookupDialog" closedby="any" aria-labelledby="matLookupTitle">
+  <form method="dialog" class="dlg-head">
+    <h2 id="matLookupTitle">材料用途反查</h2>
+    <button type="submit" class="dlg-close" aria-label="关闭">×</button>
+  </form>
+  <p id="matLookupMeta" class="note"></p>
+  <div class="dlg-body" id="matLookupBody"></div>
+</dialog>
+
+<script src="data/data.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/cooking.js"></script>
+</body>
+</html>

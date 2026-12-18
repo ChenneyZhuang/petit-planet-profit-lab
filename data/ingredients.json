@@ -1,0 +1,2461 @@
+{
+ "meta": {
+  "generated": "2026-12-19",
+  "counts": {
+   "ingredients": 107
+  }
+ },
+ "ingredients": [
+  {
+   "name_zh": "肉",
+   "tags": [
+    "商店食材",
+    "荤食"
+   ],
+   "sell_price": 2,
+   "buy_price": 10,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ask Petit Planet 格连",
+     "url": "https://askpetitplanet.com/zh-hans/wiki/glenn",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "BWiki 肉",
+     "url": "https://wiki.biligame.com/xbgd/%E8%82%89",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "格连商店买入10/份(烹饪4级后常驻);直卖/计入料理基础价均为2,每份买入与计入价差8。机会成本应按买入10计,菜价公式按2计。"
+  },
+  {
+   "name_zh": "蛋",
+   "tags": [
+    "商店食材",
+    "荤食"
+   ],
+   "sell_price": 2,
+   "buy_price": 10,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ask Petit Planet 格连",
+     "url": "https://askpetitplanet.com/zh-hans/wiki/glenn",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "格连商店买入10/份(烹饪4级后常驻);直卖/计入料理基础价均为2,每份买入与计入价差8。机会成本应按买入10计,菜价公式按2计。"
+  },
+  {
+   "name_zh": "奶",
+   "tags": [
+    "商店食材",
+    "荤食"
+   ],
+   "sell_price": 2,
+   "buy_price": 10,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ask Petit Planet 格连",
+     "url": "https://askpetitplanet.com/zh-hans/wiki/glenn",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "格连商店买入10/份(烹饪4级后常驻);直卖/计入料理基础价均为2,每份买入与计入价差8。机会成本应按买入10计,菜价公式按2计。"
+  },
+  {
+   "name_zh": "苹果",
+   "tags": [
+    "水果",
+    "树生水果"
+   ],
+   "sell_price": 2,
+   "buy_price": null,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ask Petit Planet 烹饪",
+     "url": "https://askpetitplanet.com/zh-hans/wiki/cooking",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "树生水果基础价2;计入料理同为2。牛油果繁中作酪梨。无商店直售价(树种另计)。"
+  },
+  {
+   "name_zh": "李子",
+   "tags": [
+    "水果",
+    "树生水果"
+   ],
+   "sell_price": 2,
+   "buy_price": null,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ask Petit Planet 烹饪",
+     "url": "https://askpetitplanet.com/zh-hans/wiki/cooking",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "树生水果基础价2;计入料理同为2。牛油果繁中作酪梨。无商店直售价(树种另计)。"
+  },
+  {
+   "name_zh": "芒果",
+   "tags": [
+    "水果",
+    "树生水果"
+   ],
+   "sell_price": 2,
+   "buy_price": null,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ask Petit Planet 烹饪",
+     "url": "https://askpetitplanet.com/zh-hans/wiki/cooking",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "树生水果基础价2;计入料理同为2。牛油果繁中作酪梨。无商店直售价(树种另计)。"
+  },
+  {
+   "name_zh": "牛油果",
+   "tags": [
+    "水果",
+    "树生水果"
+   ],
+   "sell_price": 2,
+   "buy_price": null,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ask Petit Planet 烹饪",
+     "url": "https://askpetitplanet.com/zh-hans/wiki/cooking",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "树生水果基础价2;计入料理同为2。牛油果繁中作酪梨。无商店直售价(树种另计)。"
+  },
+  {
+   "name_zh": "仙人掌果",
+   "tags": [
+    "水果",
+    "树生水果"
+   ],
+   "sell_price": 2,
+   "buy_price": null,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ask Petit Planet 烹饪",
+     "url": "https://askpetitplanet.com/zh-hans/wiki/cooking",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "树生水果基础价2;计入料理同为2。牛油果繁中作酪梨。无商店直售价(树种另计)。"
+  },
+  {
+   "name_zh": "甘蔗",
+   "tags": [
+    "水果"
+   ],
+   "sell_price": null,
+   "buy_price": null,
+   "price_kind": "unknown",
+   "provenance": [
+    {
+     "source": "Ask Petit Planet 烹饪",
+     "url": "https://askpetitplanet.com/zh-hans/wiki/cooking",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "Ask分类列为水果(仅分类);未核到可入锅实物及售价,写null不编造。"
+  },
+  {
+   "name_zh": "香菇",
+   "tags": [
+    "菇类",
+    "蔬菜",
+    "采集物"
+   ],
+   "sell_price": 2,
+   "buy_price": null,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "采集菇类基础价2;计入料理同为2。"
+  },
+  {
+   "name_zh": "金针菇",
+   "tags": [
+    "菇类",
+    "蔬菜",
+    "采集物"
+   ],
+   "sell_price": 2,
+   "buy_price": null,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "采集菇类基础价2;计入料理同为2。"
+  },
+  {
+   "name_zh": "平菇",
+   "tags": [
+    "菇类",
+    "蔬菜",
+    "采集物"
+   ],
+   "sell_price": 2,
+   "buy_price": null,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "采集菇类基础价2;计入料理同为2。"
+  },
+  {
+   "name_zh": "竹笋",
+   "tags": [
+    "蔬菜",
+    "采集物"
+   ],
+   "sell_price": 2,
+   "buy_price": null,
+   "price_kind": "fixed",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "野外蔬菜基础价2;计入料理同为2,常为蔬菜槽最便宜选项。"
+  },
+  {
+   "name_zh": "瘦小小麦",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 6,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "小麦",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异小麦",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕小麦",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小水稻",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 6,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。 菜谱槽位常称稻米,实物名水稻。"
+  },
+  {
+   "name_zh": "水稻",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。 菜谱槽位常称稻米,实物名水稻。"
+  },
+  {
+   "name_zh": "奇异水稻",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。 菜谱槽位常称稻米,实物名水稻。"
+  },
+  {
+   "name_zh": "丰硕水稻",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。 菜谱槽位常称稻米,实物名水稻。"
+  },
+  {
+   "name_zh": "瘦小辣椒",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 6,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "辣椒",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异辣椒",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕辣椒",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小大蒜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 6,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "大蒜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异大蒜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕大蒜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小火龙果",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 6,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "火龙果",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异火龙果",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕火龙果",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);1天1茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小番茄",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "番茄",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异番茄",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕番茄",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小甜瓜",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "甜瓜",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异甜瓜",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕甜瓜",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小百香果",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "百香果",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异百香果",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕百香果",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小土豆",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "土豆",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异土豆",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕土豆",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小菠萝",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "菠萝",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异菠萝",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕菠萝",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小卷心菜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "卷心菜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异卷心菜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕卷心菜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小玉米",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "玉米",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异玉米",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕玉米",
+   "tags": [
+    "谷物",
+    "作物"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小草莓",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "草莓",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异草莓",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕草莓",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小黄瓜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "黄瓜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异黄瓜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕黄瓜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小胡萝卜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "胡萝卜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异胡萝卜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕胡萝卜",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小茄子",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "茄子",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异茄子",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕茄子",
+   "tags": [
+    "作物",
+    "蔬菜"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "瘦小蓝莓",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "瘦小(白色/普通槽可用);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "蓝莓",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通;2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "奇异蓝莓",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "奇异(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "丰硕蓝莓",
+   "tags": [
+    "作物",
+    "水果"
+   ],
+   "sell_price": 50,
+   "buy_price": null,
+   "price_kind": "market_variable",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "丰硕(紫色珍稀);2天3茬作物。sell_price为BWiki基础售价,计入料理同此价;今日菜市为浮动收购价(按天/星球变,可能高于基础价),机会成本须单独按当日菜市价输入,不能用基础价代替。种子买入价非果实买入价,故buy_price=null。"
+  },
+  {
+   "name_zh": "白百合",
+   "tags": [
+    "鲜花"
+   ],
+   "sell_price": 2,
+   "buy_price": null,
+   "price_kind": "flower_tier",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "鲜花普通档代表;鲜花四档基础价2/12/48/240,计入料理同此价。鲜花槽最低成本取普通档2。"
+  },
+  {
+   "name_zh": "灿黄百合",
+   "tags": [
+    "鲜花"
+   ],
+   "sell_price": 12,
+   "buy_price": null,
+   "price_kind": "flower_tier",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "鲜花优质档(培育新色)代表;鲜花四档基础价2/12/48/240,计入料理同此价。鲜花槽最低成本取普通档2。"
+  },
+  {
+   "name_zh": "黑绒百合",
+   "tags": [
+    "鲜花"
+   ],
+   "sell_price": 48,
+   "buy_price": null,
+   "price_kind": "flower_tier",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "鲜花珍稀档(培育新色)代表;鲜花四档基础价2/12/48/240,计入料理同此价。鲜花槽最低成本取普通档2。"
+  },
+  {
+   "name_zh": "星漫风铃草",
+   "tags": [
+    "鲜花"
+   ],
+   "sell_price": 240,
+   "buy_price": null,
+   "price_kind": "flower_tier",
+   "provenance": [
+    {
+     "source": "BWiki 植物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "鲜花特等档(培育新色)代表;鲜花四档基础价2/12/48/240,计入料理同此价。鲜花槽最低成本取普通档2。"
+  },
+  {
+   "name_zh": "草鱼",
+   "tags": [
+    "鱼"
+   ],
+   "sell_price": 14,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "BWiki 生物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E7%94%9F%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通鱼/淡水鱼最低档代表。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens品类区间:普通14~17/珍稀30~44/特等130~206(最低星级)。"
+  },
+  {
+   "name_zh": "罗非鱼",
+   "tags": [
+    "鱼"
+   ],
+   "sell_price": 14,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "BWiki 生物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E7%94%9F%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通鱼最低档。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens品类区间:普通14~17/珍稀30~44/特等130~206(最低星级)。"
+  },
+  {
+   "name_zh": "鲑鱼",
+   "tags": [
+    "鱼"
+   ],
+   "sell_price": 14,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "BWiki 生物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E7%94%9F%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通海鱼最低档。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens品类区间:普通14~17/珍稀30~44/特等130~206(最低星级)。"
+  },
+  {
+   "name_zh": "食蚊鱼",
+   "tags": [
+    "鱼"
+   ],
+   "sell_price": 15,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "BWiki 生物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E7%94%9F%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通淡水鱼。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens品类区间:普通14~17/珍稀30~44/特等130~206(最低星级)。"
+  },
+  {
+   "name_zh": "青鱼",
+   "tags": [
+    "鱼"
+   ],
+   "sell_price": 16,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "BWiki 生物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E7%94%9F%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通淡水鱼。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens品类区间:普通14~17/珍稀30~44/特等130~206(最低星级)。"
+  },
+  {
+   "name_zh": "松毬鱼",
+   "tags": [
+    "鱼"
+   ],
+   "sell_price": 30,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "BWiki 生物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E7%94%9F%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "紫色珍稀鱼最低档(Ludens作松球鱼)。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens品类区间:普通14~17/珍稀30~44/特等130~206(最低星级)。"
+  },
+  {
+   "name_zh": "唐鱼",
+   "tags": [
+    "鱼"
+   ],
+   "sell_price": 31,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "BWiki 生物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E7%94%9F%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "紫色珍稀淡水鱼;由Ludens晶彩蒸鱼饭最便宜组合39-瘦小水稻6-竹笋2反推,非单品页直读。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens品类区间:普通14~17/珍稀30~44/特等130~206(最低星级)。"
+  },
+  {
+   "name_zh": "红钩吻鲑",
+   "tags": [
+    "鱼"
+   ],
+   "sell_price": 130,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "BWiki 生物筛选",
+     "url": "https://wiki.biligame.com/xbgd/%E7%94%9F%E7%89%A9%E7%AD%9B%E9%80%89",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "金色特等鱼最低档(Ludens梦幻什锦132-苹果2反推,与其特等鱼130~206下限一致)。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens品类区间:普通14~17/珍稀30~44/特等130~206(最低星级)。"
+  },
+  {
+   "name_zh": "锯缘青蟹",
+   "tags": [
+    "海鲜",
+    "蟹类"
+   ],
+   "sell_price": 20,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通海鲜/蟹类最低;PetitPlanet101作青蟹20。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "胜利黎明蟹",
+   "tags": [
+    "海鲜",
+    "蟹类"
+   ],
+   "sell_price": 22,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通蟹;现有materials.json同价22。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "寄居蟹",
+   "tags": [
+    "海鲜",
+    "蟹类"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通蟹。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "虎纹对虾",
+   "tags": [
+    "海鲜",
+    "虾类"
+   ],
+   "sell_price": 22,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通虾最低档(Ludens靓仔鱼虾汤36-鲑鱼14反推)。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "皮皮虾",
+   "tags": [
+    "海鲜",
+    "虾类"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通虾。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "盘鲍",
+   "tags": [
+    "海鲜",
+    "贝类"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通贝类最低档。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "珠贝",
+   "tags": [
+    "海鲜",
+    "贝类"
+   ],
+   "sell_price": 25,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通贝类。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "波纹龙虾",
+   "tags": [
+    "海鲜",
+    "龙虾"
+   ],
+   "sell_price": 29,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通龙虾最低档(Ludens番茄龙虾汤41-瘦小番茄12反推)。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "海胆",
+   "tags": [
+    "海鲜",
+    "海胆"
+   ],
+   "sell_price": 24,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "普通海胆(Ludens海胆龙虾汤53-波纹龙虾29反推)。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "蜜蜂虾",
+   "tags": [
+    "海鲜",
+    "虾类"
+   ],
+   "sell_price": 51,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "紫色珍稀海鲜最低档之一。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "玫瑰龙虾",
+   "tags": [
+    "海鲜",
+    "龙虾"
+   ],
+   "sell_price": 51,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "紫色珍稀龙虾最低档。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "清白招潮蟹",
+   "tags": [
+    "海鲜",
+    "蟹类"
+   ],
+   "sell_price": 58,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "紫色珍稀蟹最低档。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "紫海扇蛤",
+   "tags": [
+    "海鲜",
+    "贝类"
+   ],
+   "sell_price": 60,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "紫色珍稀贝类(Ludens作紫色海扇蛤)。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  },
+  {
+   "name_zh": "高腰海胆",
+   "tags": [
+    "海鲜",
+    "海胆"
+   ],
+   "sell_price": 58,
+   "buy_price": null,
+   "price_kind": "star_scaled",
+   "provenance": [
+    {
+     "source": "Ludens 料理售价与熟练度",
+     "url": "https://guide.ludens.com.tw/petit-planet/cooking-price/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "PetitPlanet101 可选食材(交叉核对)",
+     "url": "https://petitplanet101.com/zh-cn/cooking-handbook/crab-and-clam-stir-fry/ingredients/",
+     "date": "2026-12-19"
+    }
+   ],
+   "notes": "紫色珍稀海胆;由Ludens刺锅海胆蒸蛋80-锯缘青蟹20-蛋2反推,非单品页直读。1★基础价;2★约x1.1、3★约x1.3,计入料理按实际星级售价。Ludens海岸生物区间:普通20~29/珍稀51~70/特等173~250(最低星级)。"
+  }
+ ]
+}

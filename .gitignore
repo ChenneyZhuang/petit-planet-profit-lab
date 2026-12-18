@@ -1,0 +1,16 @@
+.DS_Store
+scripts/__pycache__/
+dist/
+preview-standalone.html
+
+# Private notes, handoff logs, and third-party raw scrapes
+AGENTS.md
+BRIEF.md
+data/raw/
+data/raw.zip
+research/page1-replica.png
+research/page1-verification.csv
+research/2026-12-19-site-check.md
+research/2026-12-19-validation.txt
+research/2026-12-19-cooking-validation.txt
+research/cooking-sources-raw.md

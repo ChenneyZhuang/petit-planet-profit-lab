@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "note": "增量数据补丁：按 id 或 name_zh 覆盖单条字段（如售价、availability、sell_price），运行 python3 scripts/rebuild_data.py 生效。"
+  },
+  "furniture_updates": {},
+  "material_updates": {},
+  "recipe_updates": {},
+  "ingredient_updates": {}
+}

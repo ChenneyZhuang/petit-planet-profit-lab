@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""生成单文件预览 preview-standalone.html：把 CSS / 数据 / JS 全部内嵌进 index.html，
+方便在手机上直接打开（不需要起服务器）。改完 assets 或 data 后重跑本脚本。"""
+import pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def read(rel):
+    return (ROOT / rel).read_text(encoding="utf-8")
+
+
+def main():
+    html = read("index.html")
+    html = html.replace(
+        '<link rel="stylesheet" href="assets/style.css">',
+        "<style>\n" + read("assets/style.css") + "\n</style>",
+    )
+    for src in ("data/data.js", "assets/app.js", "assets/cooking.js"):
+        html = html.replace(
+            f'<script src="{src}"></script>',
+            "<script>\n" + read(src) + "\n</script>",
+        )
+    assert 'src="data/' not in html and 'src="assets/' not in html and "assets/style.css" not in html, \
+        "仍有外部引用，内嵌失败"
+    out = ROOT / "preview-standalone.html"
+    out.write_text(html, encoding="utf-8")
+    print(f"已生成 {out}（{out.stat().st_size // 1024} KB）")
+
+
+if __name__ == "__main__":
+    main()
