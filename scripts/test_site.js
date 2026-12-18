@@ -259,11 +259,12 @@ const chipCount = (html) => (html.match(/class="chip"/g) || []).length;
 
   // preview 内嵌新鲜度：按 build_preview.py 逻辑重构并逐字比较
   let html = read("index.html");
-  html = html.replace('<link rel="stylesheet" href="assets/style.css">',
-    "<style>\n" + read("assets/style.css") + "\n</style>");
+  html = html.replace(/<link rel="stylesheet" href="assets\/style\.css(?:\?[^"]*)?">/,
+    () => "<style>\n" + read("assets/style.css") + "\n</style>");
   for (const src of ["data/data.js", "assets/i18n.js", "assets/app.js", "assets/cooking.js"]) {
-    html = html.replace(`<script src="${src}"></script>`,
-      "<script>\n" + read(src) + "\n</script>");
+    const escSrc = src.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    html = html.replace(new RegExp(`<script src="${escSrc}(?:\\?[^"]*)?"><\\/script>`),
+      () => "<script>\n" + read(src) + "\n</script>");
   }
   check("preview-standalone 内嵌最新代码与数据", html === read("preview-standalone.html"),
     "不一致，重跑 scripts/build_preview.py");
