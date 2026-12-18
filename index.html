@@ -11,7 +11,10 @@
 </head>
 <body>
 <header>
-  <h1>🌿 星布谷地利润实验室</h1>
+  <div class="header-top">
+    <h1>🌿 星布谷地利润实验室</h1>
+    <button id="langToggle" type="button" class="lang-btn" title="Switch language">EN</button>
+  </div>
   <p class="sub" id="sub">家具制作收益 · 利润率 =（成品售价 − 材料直卖价）÷ 材料直卖价 · 材料价为机会成本（昆虫/鱼按 1★、花卉按基础档）</p>
   <p class="stats" id="stats"></p>
   <nav class="tabs" role="tablist" aria-label="计算模块">
@@ -148,7 +151,7 @@
     <button data-cpreset="tag:水果">🍎 只用水果槽</button>
     <button data-cpreset="single">单一品类</button>
   </div>
-  <p class="note">利润口径：以 Ludens「最便宜食材组合」基础价为机会成本，商店肉/蛋/奶按买入 10 计（计入菜价仅 2）；售价=round(食材基础价总和×熟练度倍率)。作物当日菜市价、鱼/海鲜星级、梦幻果王实际价值都会改变实际利润；图鉴另有固定档价 10/20/50 口径，见审计报告。</p>
+  <p class="note" id="cPolicyNote">利润口径：以 Ludens「最便宜食材组合」基础价为机会成本，商店肉/蛋/奶按买入 10 计（计入菜价仅 2）；售价=round(食材基础价总和×熟练度倍率)。作物当日菜市价、鱼/海鲜星级、梦幻果王实际价值都会改变实际利润；图鉴另有固定档价 10/20/50 口径，见审计报告。</p>
 </section>
 <main id="cookingMain" hidden>
   <p class="count" id="ccount" aria-live="polite"></p>
@@ -178,6 +181,7 @@
 </dialog>
 
 <script src="data/data.js"></script>
+<script src="assets/i18n.js"></script>
 <script src="assets/app.js"></script>
 <script src="assets/cooking.js"></script>
 </body>

@@ -16,7 +16,7 @@ def main():
         '<link rel="stylesheet" href="assets/style.css">',
         "<style>\n" + read("assets/style.css") + "\n</style>",
     )
-    for src in ("data/data.js", "assets/app.js", "assets/cooking.js"):
+    for src in ("data/data.js", "assets/i18n.js", "assets/app.js", "assets/cooking.js"):
         html = html.replace(
             f'<script src="{src}"></script>',
             "<script>\n" + read(src) + "\n</script>",

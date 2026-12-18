@@ -20,6 +20,8 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
 header{padding:28px 20px 8px;max-width:1180px;margin:0 auto}
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lang-btn{font-size:14px;padding:6px 14px;border-radius:99px;font-weight:600}
 h1{margin:0;font-size:30px}
 .sub{color:var(--muted);margin:8px 0 4px}
 .stats{color:var(--accent);font-weight:600;margin:4px 0}

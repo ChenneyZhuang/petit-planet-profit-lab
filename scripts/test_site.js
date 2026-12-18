@@ -76,7 +76,8 @@ class El {
 function makeDOM() {
   const els = {};
   const def = (id, opts) => { els[id] = new El(id, opts); return els[id]; };
-  def("stats"); def("sub"); def("tabFurniture", { tag: "button", classes: ["active"] });
+  def("stats"); def("sub"); def("langToggle", { tag: "button" });
+  def("tabFurniture", { tag: "button", classes: ["active"] });
   def("tabCooking", { tag: "button" });
   // 家具
   def("furnitureControls"); def("furnitureMain");
@@ -120,14 +121,14 @@ function makeDOM() {
   cpresets._buttons = ["all", "tag:鱼", "tag:海鲜", "noshop", "tag:水果", "single"]
     .map((p, i) => new El("cpreset" + i, { tag: "button", attrs: { "data-cpreset": p },
       classes: i === 0 ? ["active"] : [] }));
-  def("ccount"); def("ctbody"); def("cnote"); def("footerText");
+  def("ccount"); def("ctbody"); def("cnote"); def("cPolicyNote"); def("footerText");
   return els;
 }
 
 /* 加载页面：search 为初始 URL 查询串；mutateData 可注入改过的数据（XSS 测试） */
-function loadPage(search, mutateData) {
+function loadPage(search, mutateData, hostname) {
   const els = makeDOM();
-  const location = { search: search || "", pathname: "/index.html" };
+  const location = { search: search || "", pathname: "/index.html", hostname: hostname || "" };
   const store = {};
   const sandbox = {
     console, URLSearchParams,
@@ -137,8 +138,11 @@ function loadPage(search, mutateData) {
       removeItem: (k) => { delete store[k]; }
     },
     document: {
+      documentElement: { lang: "zh-CN" },
       getElementById: (id) => els[id] || null,
       createElement: (tag) => new El("", { tag }),
+      querySelector: () => null,
+      querySelectorAll: () => [],
       title: ""
     },
     location,
@@ -157,6 +161,7 @@ function loadPage(search, mutateData) {
   } else {
     vm.runInContext(read("data/data.js"), sandbox);
   }
+  vm.runInContext(read("assets/i18n.js"), sandbox);
   vm.runInContext(read("assets/app.js"), sandbox);
   vm.runInContext(read("assets/cooking.js"), sandbox);
   return { els, location, sandbox,
@@ -256,13 +261,13 @@ const chipCount = (html) => (html.match(/class="chip"/g) || []).length;
   let html = read("index.html");
   html = html.replace('<link rel="stylesheet" href="assets/style.css">',
     "<style>\n" + read("assets/style.css") + "\n</style>");
-  for (const src of ["data/data.js", "assets/app.js", "assets/cooking.js"]) {
+  for (const src of ["data/data.js", "assets/i18n.js", "assets/app.js", "assets/cooking.js"]) {
     html = html.replace(`<script src="${src}"></script>`,
       "<script>\n" + read(src) + "\n</script>");
   }
   check("preview-standalone 内嵌最新代码与数据", html === read("preview-standalone.html"),
     "不一致，重跑 scripts/build_preview.py");
-  for (const src of ["data/data.js", "assets/app.js", "assets/cooking.js", "assets/style.css"]) {
+  for (const src of ["data/data.js", "assets/i18n.js", "assets/app.js", "assets/cooking.js", "assets/style.css"]) {
     check(src + " 无 </script> 破坏内嵌", read(src).indexOf("</script") < 0);
   }
   // index 引用的 id 在 JS 里都有、JS 引用的 id 在 index 里都有
@@ -835,6 +840,17 @@ const chipCount = (html) => (html.match(/class="chip"/g) || []).length;
     r[1].text.indexOf("白风铃草挂画") >= 0 && r[10].text.indexOf("2 件") >= 0 && r[10].text.indexOf("+120") >= 0));
   p.els.onlyCraftable.checked = true; p.els.onlyCraftable.dispatch("change");
   check("只看手头够做过滤", fNames(p).includes("白风铃草挂画") && fRows(p).every((r) => r[10].text.indexOf("件") >= 0));
+  // 域名自动切换中英文
+  p = loadPage("", null, "petit.ichenney.com");
+  check("petit域名自动英文", p.sandbox.document.title.indexOf("Petit Planet Profit Lab") >= 0 &&
+    p.els.count.textContent.indexOf("Showing") >= 0 && p.els.tabCooking.textContent === "🍳 Cooking" &&
+    p.els.langToggle.textContent === "中文");
+  p = loadPage("", null, "xbgd.ichenney.com");
+  check("xbgd域名默认中文", p.sandbox.document.title.indexOf("星布谷地利润实验室") >= 0 &&
+    p.els.count.textContent.indexOf("当前显示") >= 0);
+  p = loadPage("?tab=cooking&lang=en");
+  check("料理英文渲染", p.els.ccount.textContent.indexOf("Showing") >= 0 &&
+    p.els.footerText.textContent.indexOf("Unofficial") >= 0);
   // 搜索材料大类/多词AND/料理商店标记
   p = loadPage(""); setVal(p, "q", "木材");
   check("家具搜材料大类有结果", fRows(p).length > 0);

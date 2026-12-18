@@ -6,10 +6,12 @@
 2. **烧什么菜最赚？** 按菜谱熟练度、鱼/海鲜星级、菜市作物倍率、星订单报酬计算，对比直卖、交星订单、自己吃回力气三种去向。
 3. **手里的材料/食材怎么用最值？** 点击任意材料或食材即可弹窗反查所有可用配方与收益对比；料理页签「只用所选食材」支持直接输入具体食材（如 `罗非鱼`、`草莓`）做槽位匹配与实时利润试算。
 
-## 在线访问
+## 在线访问 / Live Site
 
-- 中文入口：<https://xbgd.ichenney.com>
-- English / International URL：<https://petit.ichenney.com>（当前提供中文界面，后续可直接按域名自动切换英文 UI）
+- 🇨🇳 中文版：<https://xbgd.ichenney.com>
+- 🌐 English Edition：<https://petit.ichenney.com>（自动启用英文界面，支持右上角一键切换中/英文）
+
+> **Petit Planet Profit Lab** is an unofficial, zero-backend crafting & cooking profit calculator for *Petit Planet* (*星布谷地*). It helps you find the highest-margin furniture & dishes, reverse-lookup uses for any material/ingredient, calculate craftable quantities from hand-held materials, and compare direct selling vs. Star Orders vs. stamina value.
 
 ## 主要特性
 

@@ -1,4 +1,10 @@
 (function () {
+  var I = window.PP_I18N || {
+    isEn: function () { return false; },
+    t: function (z) { return z; },
+    onChange: function () {},
+    KIND_EN: {}, TOOL_EN: {}, QUALITY_EN: {}
+  };
   var data = window.PP_COOKING || { recipes: [], ingredients: [], meta: {} };
   var $ = function (id) { return document.getElementById(id); };
   function safeReplace(url) {
@@ -124,7 +130,7 @@
     if (p.get("cfee")) $("cstarFee").value = p.get("cfee");
     if ($("cbioStar") && ["1", "1.1", "1.3"].indexOf(p.get("cbio")) >= 0) $("cbioStar").value = p.get("cbio");
     if ($("ccropMult") && ["1", "0.5", "0.8", "1.5", "2"].indexOf(p.get("ccrop")) >= 0) $("ccropMult").value = p.get("ccrop");
-    if (p.get("casc") === "1") { state.desc = false; $("cdir").textContent = "↑ 低→高"; }
+    if (p.get("casc") === "1") { state.desc = false; $("cdir").textContent = I.t("↑ 低→高", "↑ Low→High"); }
   }
   function writeURL() {
     var p = new URLSearchParams(location.search);
@@ -322,26 +328,28 @@
       return a.r.name_zh.localeCompare(b.r.name_zh, "zh");
     });
 
-    $("ccount").textContent = "当前显示 " + list.length + " 道 · 熟练度倍率 ×" + (mult / 100) +
-      " · 星订单按 " + starTotal + " 碎钱计";
+    $("ccount").textContent = I.isEn()
+      ? ("Showing " + list.length + " dishes · Proficiency ×" + (mult / 100) + " · Star Order " + starTotal + " Dough")
+      : ("当前显示 " + list.length + " 道 · 熟练度倍率 ×" + (mult / 100) + " · 星订单按 " + starTotal + " 碎钱计");
     $("ctbody").innerHTML = list.map(function (y, i) {
       var r = y.r, x = y.x;
       var combo = (y.activeCombo || []).map(function (c) {
         return '<button type="button" class="mat-link" data-lookup-ing="' + esc(c.name) + '">' +
           esc(c.name) + "</button>" + (c.base_price != null ? "(" + c.base_price + ")" : "");
       }).join("、") || "—";
-      if (y.isCustomTrial) combo += ' <span class="alias">（按所选试算）</span>';
+      if (y.isCustomTrial) combo += ' <span class="alias">' + I.t("（按所选试算）", " (Selected trial)") + "</span>";
       var fmt = function (v) {
         if (v == null) return "—";
         return '<span class="' + (v >= 0 ? "diff-pos" : "diff-neg") + '">' + (v > 0 ? "+" : "") + v + "</span>";
       };
-      var badge = '<span class="badge' + (r.kind === "normal" ? " normal" : "") + '">' +
-        esc(KIND[r.kind] || r.kind) + "</span>";
-      badge += ' <span class="badge normal">' + (r.provenance || []).length + " 来源</span>";
-      if (x.hasShop) badge += ' <span class="badge">含商店食材⚠</span>';
-      if (r.quality) badge += ' <span class="badge normal">' + esc(r.quality) + "</span>";
+      var kindLbl = I.isEn() ? (I.KIND_EN[r.kind] || r.kind) : (KIND[r.kind] || r.kind);
+      var badge = '<span class="badge' + (r.kind === "normal" ? " normal" : "") + '">' + esc(kindLbl) + "</span>";
+      badge += ' <span class="badge normal">' + (r.provenance || []).length + I.t(" 来源", " src") + "</span>";
+      if (x.hasShop) badge += ' <span class="badge">' + I.t("含商店食材⚠", "Shop Item⚠") + "</span>";
+      if (r.quality) badge += ' <span class="badge normal">' + esc(I.isEn() ? (I.QUALITY_EN[r.quality] || r.quality) : r.quality) + "</span>";
+      var toolTxt = r.tool ? (I.isEn() ? (I.TOOL_EN[r.tool] || r.tool) : r.tool) : "";
       return "<tr><td>" + (i + 1) + '</td><td class="name">' + esc(r.name_zh) +
-        (r.tool ? '<br><span class="alias">' + esc(r.tool) + (r.unlock ? " · " + esc(r.unlock) : "") + "</span>" : "") + "</td>" +
+        (toolTxt ? '<br><span class="alias">' + esc(toolTxt) + (r.unlock ? " · " + esc(r.unlock) : "") + "</span>" : "") + "</td>" +
         '<td class="mats">' + esc(x.slotText || "—") + "</td>" +
         '<td class="mats">' + combo + "</td>" +
         '<td class="num">' + (y.cost == null ? "—" : y.cost) + "</td>" +
@@ -355,9 +363,13 @@
         '<td class="num">' + (y.perDough == null ? "—" :
           Math.round(y.perDough * 100) / 100) + "</td>" +
         "<td>" + badge + "</td></tr>";
-    }).join("") || '<tr><td colspan="12" class="empty">没有符合条件的料理，试着放宽筛选。</td></tr>';
+    }).join("") || '<tr><td colspan="12" class="empty">' +
+      I.t("没有符合条件的料理，试着放宽筛选。", "No matching dishes. Try relaxing your filters.") + "</td></tr>";
 
-    $("cnote").textContent = "直卖利润 = 售价 − 最便宜组合机会成本；入门档加工基本不增值，掌握 +10% 起才开始赚。星订单利润与菜价无关，用最便宜合格食材交单最划算，但每日接单次数有限。";
+    $("cnote").textContent = I.t(
+      "直卖利润 = 售价 − 最便宜组合机会成本；入门档加工基本不增值，掌握 +10% 起才开始赚。星订单利润与菜价无关，用最便宜合格食材交单最划算，但每日接单次数有限。",
+      "Direct Profit = Sell − Cheapest combo opportunity cost. Beginner (×1.0) rarely adds value; profit starts at Master (×1.1). Star Order profit is fixed regardless of dish price—use the cheapest valid ingredients."
+    );
     renderChips();
     syncPreset();
     if (!$("cookingMain").hidden) writeURL();
@@ -417,20 +429,25 @@
       if (b.diff == null) return -1;
       return b.diff - a.diff;
     });
-    var meta = "直卖基础价：" + (ing.sell_price != null ? ing.sell_price + " 碎钱" : "未核到") +
-      ((ing.tags && ing.tags.length) ? " · 标签：" + ing.tags.join("、") : "") +
-      " · 共有 " + uses.length + " 道菜可用此食材（当前按 ×" + (mult / 100) + " 排）";
-    var body = '<table><thead><tr><th>菜名</th><th>食材槽位</th><th class="num">最便宜成本</th><th class="num">售价</th>' +
-      '<th class="num">直卖利润</th><th>匹配</th></tr></thead><tbody>' +
+    var meta = I.isEn()
+      ? ("Base sell: " + (ing.sell_price != null ? ing.sell_price + " Dough" : "N/A") +
+        ((ing.tags && ing.tags.length) ? " · Tags: " + ing.tags.join(", ") : "") +
+        " · Usable in " + uses.length + " dishes (at ×" + (mult / 100) + ")")
+      : ("直卖基础价：" + (ing.sell_price != null ? ing.sell_price + " 碎钱" : "未核到") +
+        ((ing.tags && ing.tags.length) ? " · 标签：" + ing.tags.join("、") : "") +
+        " · 共有 " + uses.length + " 道菜可用此食材（当前按 ×" + (mult / 100) + " 排）");
+    var body = '<table><thead><tr><th>' + I.t("菜名", "Dish") + '</th><th>' + I.t("食材槽位", "Slots") +
+      '</th><th class="num">' + I.t("最便宜成本", "Min Cost") + '</th><th class="num">' + I.t("售价", "Sell") +
+      '</th><th class="num">' + I.t("直卖利润", "Profit") + '</th><th>' + I.t("匹配", "Match") + '</th></tr></thead><tbody>' +
       uses.map(function (u) {
         var r = u.r;
         var diffHtml = u.diff == null ? "—" : '<span class="' + (u.diff >= 0 ? "diff-pos" : "diff-neg") + '">' + (u.diff > 0 ? "+" : "") + u.diff + "</span>";
         return '<tr><td class="name">' + esc(r.name_zh) + '</td><td class="mats">' + esc((r.slots || []).join(" + ")) +
           '</td><td class="num">' + (u.cost == null ? "—" : u.cost) + '</td><td class="num">' + (u.sell == null ? "—" : u.sell) +
           '</td><td class="num">' + diffHtml + '</td><td><span class="badge normal">' +
-          (u.direct ? "最便宜组合" : "槽位兼容") + '</span></td></tr>';
+          (u.direct ? I.t("最便宜组合", "Cheapest Combo") : I.t("槽位兼容", "Slot Match")) + '</span></td></tr>';
       }).join("") + "</tbody></table>";
-    window.PP_OPEN_LOOKUP("🥘 食材用途反查 · " + ingName, meta, body);
+    window.PP_OPEN_LOOKUP(I.t("🥘 食材用途反查 · ", "🥘 Ingredient Lookup · ") + ingName, meta, body);
   });
   $("cmatMode").addEventListener("change", function () {
     state.mode = $("cmatMode").value; clearPreset(); render();
@@ -448,7 +465,7 @@
   });
   $("cdir").addEventListener("click", function () {
     state.desc = !state.desc;
-    $("cdir").textContent = state.desc ? "↓ 高→低" : "↑ 低→高";
+    $("cdir").textContent = state.desc ? I.t("↓ 高→低", "↓ High→Low") : I.t("↑ 低→高", "↑ Low→High");
     render();
   });
   $("cpresets").addEventListener("click", function (e) {
@@ -472,22 +489,38 @@
     $("tabFurniture").classList.toggle("active", !cooking);
     $("tabCooking").classList.toggle("active", cooking);
     if ($("sub")) $("sub").textContent = cooking
-      ? "料理收益 · 售价 = 食材基础价总和 × 熟练度倍率 · 直卖 / 星订单 / 回力气三种去向对比"
-      : "家具制作收益 · 利润率 =（成品售价 − 材料直卖价）÷ 材料直卖价 · 材料价为机会成本（昆虫/鱼按 1★、花卉按基础档）";
+      ? I.t("料理收益 · 售价 = 食材基础价总和 × 熟练度倍率 · 直卖 / 星订单 / 回力气三种去向对比",
+            "Cooking Profit · Sell = Base Ingredient Sum × Proficiency · Direct Sell / Star Order / Stamina")
+      : I.t("家具制作收益 · 利润率 =（成品售价 − 材料直卖价）÷ 材料直卖价 · 材料价为机会成本（昆虫/鱼按 1★、花卉按基础档）",
+            "Furniture Crafting Profit · Margin = (Sell − Material Value) ÷ Material Value · Opportunity Cost (1★ Bugs/Fish, Base Flowers)");
     document.title = cooking
-      ? "星布谷地利润实验室 · 料理收益" : "星布谷地利润实验室 · 家具制作收益";
+      ? I.t("星布谷地利润实验室 · 料理收益", "Petit Planet Profit Lab · Cooking")
+      : I.t("星布谷地利润实验室 · 家具制作收益", "Petit Planet Profit Lab · Furniture");
     $("tabFurniture").setAttribute && $("tabFurniture").setAttribute("aria-selected", cooking ? "false" : "true");
     $("tabCooking").setAttribute && $("tabCooking").setAttribute("aria-selected", cooking ? "true" : "false");
-    if (!cooking && $("stats") && furnitureStats) $("stats").textContent = furnitureStats;
+    if (!cooking && $("stats") && window.PP_DATA) {
+      var fRowsAll = (window.PP_DATA.furniture || []);
+      var fNorm = fRowsAll.filter(function (f) { return f.availability === "normal"; }).length;
+      $("stats").textContent = I.isEn()
+        ? ("Catalog " + fRowsAll.length + " · Available " + fNorm + " · Materials " + (window.PP_DATA.materials || []).length +
+           (window.PP_DATA.meta && window.PP_DATA.meta.generated ? " · Updated " + window.PP_DATA.meta.generated : ""))
+        : furnitureStats;
+    }
     if (cooking && $("stats")) {
       var verified = rows.filter(function (x) { return x.r.kind === "normal"; }).length;
-      $("stats").textContent = "母表 " + rows.length + " 道 · 已核验 " + verified +
-        " 道 · 食材 " + (data.ingredients || []).length + " 种" +
-        (data.meta && data.meta.generated ? " · 数据生成于 " + data.meta.generated : "");
+      $("stats").textContent = I.isEn()
+        ? ("Catalog " + rows.length + " · Verified " + verified +
+           " · Ingredients " + (data.ingredients || []).length +
+           (data.meta && data.meta.generated ? " · Updated " + data.meta.generated : ""))
+        : ("母表 " + rows.length + " 道 · 已核验 " + verified +
+           " 道 · 食材 " + (data.ingredients || []).length + " 种" +
+           (data.meta && data.meta.generated ? " · 数据生成于 " + data.meta.generated : ""));
     }
     if ($("footerText")) $("footerText").textContent = cooking
-      ? "非官方玩家工具，与米哈游/HoYoverse 无关。菜谱/厨具/回力气来自 Ask Petit Planet、最便宜组合与售价来自 Ludens（每条出处见 data/recipes.json）；母表 153 道，默认只看已核验 132 道，秘方/什锦保底/节日嫌疑单独标注。筛选条件会同步到网址，可直接分享链接。"
-      : "非官方玩家工具，与米哈游/HoYoverse 无关。配方来自 GamesDB、售价/分类/取得方式来自木木家具图鉴、材料单价来自 BWiki 等（每条出处见 data/furniture.json 与 data/materials.json）；两库并集 319 条，重合 313 条。活动限定 / 唤舟 / 图鉴没算 / 可获得性未确认的配方默认不进榜，可关掉「只看正常可获得」查看。筛选条件会同步到网址，可直接分享链接。";
+      ? I.t("非官方玩家工具，与米哈游/HoYoverse 无关。菜谱/厨具/回力气来自 Ask Petit Planet、最便宜组合与售价来自 Ludens（每条出处见 data/recipes.json）；母表 153 道，默认只看已核验 132 道，秘方/什锦保底/节日嫌疑单独标注。筛选条件会同步到网址，可直接分享链接。",
+            "Unofficial fan-made tool, not affiliated with miHoYo / HoYoverse. Recipes/cookware/stamina from Ask Petit Planet; cheapest combos & prices from Ludens. Filters sync to the URL for easy sharing.")
+      : I.t("非官方玩家工具，与米哈游/HoYoverse 无关。配方来自 GamesDB、售价/分类/取得方式来自木木家具图鉴、材料单价来自 BWiki 等（每条出处见 data/furniture.json 与 data/materials.json）；两库并集 319 条，重合 313 条。活动限定 / 唤舟 / 图鉴没算 / 可获得性未确认的配方默认不进榜，可关掉「只看正常可获得」查看。筛选条件会同步到网址，可直接分享链接。",
+            "Unofficial fan-made tool, not affiliated with miHoYo / HoYoverse. Recipes from GamesDB, prices/categories from Mumu DB, material prices from BWiki. Event / Gacha / Uncatalogued / Unconfirmed items are hidden by default. Filters sync to the URL for easy sharing.");
     var p = new URLSearchParams(location.search);
     if (cooking) p.set("tab", "cooking"); else p.delete("tab");
     var qs = p.toString();
@@ -498,6 +531,7 @@
   $("tabCooking").addEventListener("click", function () { setTab(true); });
 
   readURL();
+  $("cdir").textContent = state.desc ? I.t("↓ 高→低", "↓ High→Low") : I.t("↑ 低→高", "↑ Low→High");
   var tabParam = new URLSearchParams(location.search).get("tab");
   if (tabParam === "cooking") setTab(true);
   else {
@@ -507,6 +541,11 @@
       var qs2 = p2.toString();
       safeReplace((qs2 ? "?" + qs2 : location.pathname) + (location.hash || ""));
     }
+    setTab(false);
     render();
   }
+  I.onChange(function () {
+    $("cdir").textContent = state.desc ? I.t("↓ 高→低", "↓ High→Low") : I.t("↑ 低→高", "↑ Low→High");
+    setTab(!$("cookingMain").hidden);
+  });
 })();
