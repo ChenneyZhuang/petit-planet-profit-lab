@@ -876,6 +876,55 @@ const chipCount = (html) => (html.match(/class="chip"/g) || []).length;
   p.els.tabFurniture.dispatch("click");
   check("切回家具stats恢复", p.els.stats.textContent.indexOf("319 款") >= 0,
     p.els.stats.textContent);
+
+  // 全量英文数据与零汉字断言
+  const hasCJK = (s) => /[\u4e00-\u9fff]/.test(String(s || ""));
+  for (const [label, arr] of [
+    ["furniture", furnitureJ.furniture],
+    ["materials", materialsJ.materials],
+    ["recipes", recipesJ.recipes],
+    ["ingredients", ingredientsJ.ingredients]
+  ]) {
+    const badEn = arr.filter((x) => !x.name_en || hasCJK(x.name_en)).map((x) => x.name_zh);
+    eq(label + " 全部含无汉字name_en", badEn, []);
+  }
+  p = loadPage("", null, "petit.ichenney.com");
+  p.els.onlyNormal.checked = false; p.els.onlyNormal.dispatch("change");
+  p.els.onlyCalc.checked = false; p.els.onlyCalc.dispatch("change");
+  p.els.showSources.checked = true; p.els.showSources.dispatch("change");
+  const fEnText = [
+    p.els.sub.textContent, p.els.stats.textContent, p.els.count.textContent,
+    p.els.note.textContent, p.els.footerText.textContent, stripTags(p.els.tbody.innerHTML),
+    p.els.category.children.map((o) => o.textContent).join(" "),
+    p.els.matList.children.map((o) => o.value).join(" "),
+    p.els.presets._buttons.map((b) => b.textContent).join(" ")
+  ].join("\n");
+  const fCjkMatch = fEnText.match(/[\u4e00-\u9fff]+/g);
+  eq("petit英文站家具页全量无汉字", fCjkMatch || [], []);
+
+  p.els.tabCooking.dispatch("click");
+  p.els.conlyNormal.checked = false; p.els.conlyNormal.dispatch("change");
+  const cEnText = [
+    p.els.sub.textContent, p.els.stats.textContent, p.els.ccount.textContent,
+    p.els.cnote.textContent, p.els.footerText.textContent, stripTags(p.els.ctbody.innerHTML),
+    p.els.ctool.children.map((o) => o.textContent).join(" "),
+    p.els.cmatList.children.map((o) => o.value).join(" "),
+    p.els.cpresets._buttons.map((b) => b.textContent).join(" ")
+  ].join("\n");
+  const cCjkMatch = cEnText.match(/[\u4e00-\u9fff]+/g);
+  eq("petit英文站料理页全量无汉字", cCjkMatch || [], []);
+
+  // 英文搜索与英文材料/食材筛选
+  p = loadPage("", null, "petit.ichenney.com");
+  setVal(p, "q", "DIY Bench");
+  check("英文搜索DIY Bench命中", fRows(p).some((r) => r[1].text.indexOf("DIY Bench") >= 0));
+  p = loadPage("", null, "petit.ichenney.com");
+  addMat(p, "Broken Wood");
+  check("英文加入Broken Wood筛选生效", fRows(p).length > 0 && p.els.matChips.innerHTML.indexOf("Broken Wood") >= 0);
+  p = loadPage("?tab=cooking", null, "petit.ichenney.com");
+  setVal(p, "cmatMode", "only", "change");
+  addCMat(p, "Black Tilapia");
+  check("英文料理加入Black Tilapia筛选生效", cRows(p).length > 0 && p.els.cmatChips.innerHTML.indexOf("Black Tilapia") >= 0);
 })();
 
 /* ================= 汇总 ================= */

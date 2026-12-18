@@ -25,7 +25,7 @@ Helps players answer three practical questions—**what furniture to craft**, **
 | **English UI** | **<https://petit.ichenney.com>** | Auto-selects English interface (use the top-right toggle to switch to 中文 anytime) |
 | **Chinese UI (简体中文)** | **<https://xbgd.ichenney.com>** | Default Simplified Chinese interface |
 
-> **Note on Item Names:** All UI controls, tables, filters, tooltips, and formulas are localized in English on `petit.ichenney.com`. In-game item and recipe names are currently displayed in their original Chinese until official/community English mappings (`name_en`) are populated.
+> **Full English Localization:** Both UI controls and all **690+ game items, recipes, materials, and ingredients** are localized in English on `petit.ichenney.com` (official English names synced from GamesDB with community-aligned fallbacks), and search/filter inputs accept both English and Chinese names.
 
 ---
 

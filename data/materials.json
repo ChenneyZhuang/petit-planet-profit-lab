@@ -1,2246 +1,2357 @@
 {
- "meta": {
-  "generated": "2026-12-18",
-  "game_version": "1.0.0",
-  "sources": [
-   "https://gamesdb.gg/petit-planet/zh/recipes",
-   "https://mumu-petitplanet.com/furniture/"
-  ],
-  "counts": {
-   "furniture": 319,
-   "materials": 111,
-   "normal": 295,
-   "with_sell_price": 305,
-   "materials_missing_price": [
-    "特用萤石"
-   ]
-  }
- },
- "materials": [
-  {
-   "id": "m001",
-   "name_zh": "仙人掌纤维",
-   "aliases": [],
-   "tags": [
-    "杂物"
-   ],
-   "sell_price": 5,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m002",
-   "name_zh": "卷心菜",
-   "aliases": [],
-   "tags": [
-    "作物"
-   ],
-   "sell_price": 24,
-   "price_kind": "market_variable",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E5%8D%B7%E5%BF%83%E8%8F%9C",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki基础售价24；作物另有菜市浮动收购价，此为基础价"
-   ]
-  },
-  {
-   "id": "m003",
-   "name_zh": "原木",
-   "aliases": [],
-   "tags": [
-    "木材"
-   ],
-   "sell_price": 5,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m004",
-   "name_zh": "堇紫雏菊",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m005",
-   "name_zh": "大黑鳃金龟",
-   "aliases": [],
-   "tags": [
-    "昆虫"
-   ],
-   "sell_price": 18,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://gamenavi.net/zh/petit-planet/items/creatures/black-chafer-beetle/",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "GameNavi：1★18 / 2★20 / 3★23，取1★；该页标注Final Beta价格、正式版未核实"
-   ]
-  },
-  {
-   "id": "m006",
-   "name_zh": "奇异小麦",
-   "aliases": [],
-   "tags": [
-    "作物"
-   ],
-   "sell_price": 25,
-   "price_kind": "market_variable",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选基础售价25；作物另有菜市浮动收购价，此为基础价"
-   ]
-  },
-  {
-   "id": "m007",
-   "name_zh": "奶桃冰凌花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m008",
-   "name_zh": "奶桃大花马齿苋",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m009",
-   "name_zh": "奶桃小丽花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m010",
-   "name_zh": "奶桃帝王花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m011",
-   "name_zh": "奶桃朱顶红",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m012",
-   "name_zh": "奶桃百子莲",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m013",
-   "name_zh": "奶桃美人蕉",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m014",
-   "name_zh": "奶黄冰凌花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m015",
-   "name_zh": "奶黄向日葵",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m016",
-   "name_zh": "奶黄小丽花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m017",
-   "name_zh": "奶黄月季",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m018",
-   "name_zh": "嫣夜紫罗兰",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m019",
-   "name_zh": "嫣紫小丽花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m020",
-   "name_zh": "嫣红大花马齿苋",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m021",
-   "name_zh": "嫣红紫罗兰",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m022",
-   "name_zh": "寒松木",
-   "aliases": [],
-   "tags": [
-    "木材"
-   ],
-   "sell_price": 2,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m023",
-   "name_zh": "寒霜冰凌花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 240,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m024",
-   "name_zh": "小麦",
-   "aliases": [],
-   "tags": [
-    "作物"
-   ],
-   "sell_price": 12,
-   "price_kind": "market_variable",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选基础售价12；作物另有菜市浮动收购价，此为基础价"
-   ]
-  },
-  {
-   "id": "m025",
-   "name_zh": "弧丽金龟",
-   "aliases": [],
-   "tags": [
-    "昆虫"
-   ],
-   "sell_price": 12,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://gamenavi.net/petit-planet/items/creatures/indigo-beetle/",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "英文名Indigo Beetle（Popillia mutans Newman，与BWiki学名一致）；1★12 / 2★13 / 3★16，取1★；旧版16/18/21已变更"
-   ]
-  },
-  {
-   "id": "m026",
-   "name_zh": "报喜斑粉蝶",
-   "aliases": [],
-   "tags": [
-    "昆虫"
-   ],
-   "sell_price": 13,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，1★基础价"
-   ]
-  },
-  {
-   "id": "m027",
-   "name_zh": "摇蓝百子莲",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m028",
-   "name_zh": "新春红包封面",
-   "aliases": [],
-   "tags": [
-    "杂物"
-   ],
-   "sell_price": 5,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m029",
-   "name_zh": "星什紫罗兰",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 240,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m030",
-   "name_zh": "星漫风铃草",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 240,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m031",
-   "name_zh": "朝颜矮牵牛",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页搜索索引片段显示售价12；当前页面抓取未含矮牵牛组"
-   ]
-  },
-  {
-   "id": "m032",
-   "name_zh": "朱砂矿石",
-   "aliases": [],
-   "tags": [
-    "矿石",
-    "杂物"
-   ],
-   "sell_price": 1,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%B6%88%E8%80%97%E5%93%81%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki消耗品筛选：重要物品，完成相关备忘事项获得，售价1"
-   ]
-  },
-  {
-   "id": "m033",
-   "name_zh": "杂草",
-   "aliases": [],
-   "tags": [
-    "杂物"
-   ],
-   "sell_price": 1,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m034",
-   "name_zh": "杉木",
-   "aliases": [],
-   "tags": [
-    "木材"
-   ],
-   "sell_price": 5,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m035",
-   "name_zh": "松枝",
-   "aliases": [],
-   "tags": [
-    "杂物"
-   ],
-   "sell_price": 1,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%9D%BE%E6%9E%9D",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki：重要物品（制作长生书材料），售价1"
-   ]
-  },
-  {
-   "id": "m036",
-   "name_zh": "树胶",
-   "aliases": [],
-   "tags": [
-    "杂物"
-   ],
-   "sell_price": 20,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m037",
-   "name_zh": "步甲虫",
-   "aliases": [],
-   "tags": [
-    "昆虫"
-   ],
-   "sell_price": 15,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://gamenavi.net/petit-planet/items/creatures/ground-beetle/",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "英文名Ground Beetle（Chlaenius spoliatus）；1★15 / 2★17 / 3★19，取1★"
-   ]
-  },
-  {
-   "id": "m038",
-   "name_zh": "气步甲",
-   "aliases": [],
-   "tags": [
-    "昆虫"
-   ],
-   "sell_price": 37,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://gamenavi.net/petit-planet/items/creatures/bombardier-beetle/",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "英文名Bombardier Beetle；1★37 / 2★41 / 3★48，取1★"
-   ]
-  },
-  {
-   "id": "m039",
-   "name_zh": "流金石",
-   "aliases": [],
-   "tags": [
-    "矿石"
-   ],
-   "sell_price": 150,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m040",
-   "name_zh": "浅粉风铃草",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m041",
-   "name_zh": "浅紫矮牵牛",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页搜索索引片段显示售价12；当前页面抓取未含矮牵牛组"
-   ]
-  },
-  {
-   "id": "m042",
-   "name_zh": "浅蓝冰凌花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m043",
-   "name_zh": "浅蓝矮牵牛",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%B5%85%E8%93%9D%E7%9F%AE%E7%89%B5%E7%89%9B",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页当前抓取未含矮牵牛组，售价取BWiki单品页（收藏+20）"
-   ]
-  },
-  {
-   "id": "m044",
-   "name_zh": "淡粉向日葵",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m045",
-   "name_zh": "淡粉小丽花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m046",
-   "name_zh": "淡粉雏菊",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m047",
-   "name_zh": "淡蓝风铃草",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m048",
-   "name_zh": "灿黄百合",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m049",
-   "name_zh": "炽橙向日葵",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m050",
-   "name_zh": "炽橙大花马齿苋",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m051",
-   "name_zh": "炽金美人蕉",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m052",
-   "name_zh": "炽霞帝王花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m053",
-   "name_zh": "热木",
-   "aliases": [],
-   "tags": [
-    "木材"
-   ],
-   "sell_price": 5,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m054",
-   "name_zh": "特用萤石",
-   "aliases": [],
-   "tags": [
-    "矿石",
-    "杂物"
-   ],
-   "sell_price": null,
-   "price_kind": "unsellable",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E7%89%B9%E7%94%A8%E8%90%A4%E7%9F%B3",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "未核到售价：BWiki条目为重要物品且无售价字段，疑似任务物品不可直卖；故null，不编造"
-   ]
-  },
-  {
-   "id": "m055",
-   "name_zh": "猴面包木",
-   "aliases": [],
-   "tags": [
-    "木材"
-   ],
-   "sell_price": 5,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m056",
-   "name_zh": "玉金美人蕉",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m057",
-   "name_zh": "珊瑚枝",
-   "aliases": [],
-   "tags": [
-    "杂物",
-    "海鲜"
-   ],
-   "sell_price": 4,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E7%8F%8A%E7%91%9A%E6%9E%9D",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki：沙滩拾取物，售价4"
-   ]
-  },
-  {
-   "id": "m058",
-   "name_zh": "琉璃小灰蝶",
-   "aliases": [],
-   "tags": [
-    "昆虫"
-   ],
-   "sell_price": 37,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://gamenavi.net/petit-planet/items/creatures/azure-metallic-hedge-blue/",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "结论：37=1★、41=2★、48=3★（最高价），两口径不矛盾，取1★37；petitplanetcalc亦标注48为最高卖价"
-   ]
-  },
-  {
-   "id": "m059",
-   "name_zh": "瑰茶帝王花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m060",
-   "name_zh": "甘薯龟花金虫",
-   "aliases": [],
-   "tags": [
-    "昆虫"
-   ],
-   "sell_price": 37,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://gamenavi.net/zh/petit-planet/items/creatures/green-tortoise-beetle/",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "GameNavi：1★37 / 2★41 / 3★48，取1★；该页标注Final Beta价格、正式版未核实"
-   ]
-  },
-  {
-   "id": "m061",
-   "name_zh": "白冰凌花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m062",
-   "name_zh": "白朱顶红",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m063",
-   "name_zh": "白百合",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m064",
-   "name_zh": "白矮牵牛",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E7%99%BD%E7%9F%AE%E7%89%B5%E7%89%9B",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页当前抓取未含矮牵牛组，售价取BWiki单品页（收藏+5）"
-   ]
-  },
-  {
-   "id": "m065",
-   "name_zh": "白雏菊",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m066",
-   "name_zh": "白风铃草",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m067",
-   "name_zh": "石英",
-   "aliases": [],
-   "tags": [
-    "矿石"
-   ],
-   "sell_price": 20,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m068",
-   "name_zh": "碎木",
-   "aliases": [],
-   "tags": [
-    "木材"
-   ],
-   "sell_price": 2,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m069",
-   "name_zh": "碎石",
-   "aliases": [],
-   "tags": [
-    "矿石"
-   ],
-   "sell_price": 3,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m070",
-   "name_zh": "碎贝壳",
-   "aliases": [],
-   "tags": [
-    "杂物",
-    "海鲜"
-   ],
-   "sell_price": 4,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E7%A2%8E%E8%B4%9D%E5%A3%B3",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki：沙滩拾取物，售价4"
-   ]
-  },
-  {
-   "id": "m071",
-   "name_zh": "竹子",
-   "aliases": [],
-   "tags": [
-    "木材"
-   ],
-   "sell_price": 5,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m072",
-   "name_zh": "粉月季",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m073",
-   "name_zh": "粉紫罗兰",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m074",
-   "name_zh": "紫大花马齿苋",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m075",
-   "name_zh": "紫帝王花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m076",
-   "name_zh": "紫罗兰",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m077",
-   "name_zh": "紫霞月季",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m078",
-   "name_zh": "紫霞百合",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m079",
-   "name_zh": "红美人蕉",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m080",
-   "name_zh": "红裙伪珍蛱蝶",
-   "aliases": [],
-   "tags": [
-    "昆虫"
-   ],
-   "sell_price": 45,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://petitplanetguide.net/creatures/red-false-acraea",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "英文名Red False Acraea（Pseudacraea clarki，与BWiki学名一致）；1★45 / 2★50 / 3★58，取1★"
-   ]
-  },
-  {
-   "id": "m081",
-   "name_zh": "纯净雪花",
-   "aliases": [],
-   "tags": [
-    "杂物"
-   ],
-   "sell_price": 50,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m082",
-   "name_zh": "绮霞大花马齿苋",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 240,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m083",
-   "name_zh": "绯粉风铃草",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m084",
-   "name_zh": "绿向日葵",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m085",
-   "name_zh": "罗非鱼",
-   "aliases": [],
-   "tags": [
-    "鱼"
-   ],
-   "sell_price": 14,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://gamenavi.net/zh/petit-planet/items/creatures/fish/",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "GameNavi：1★14 / 2★15 / 3★18，取1★"
-   ]
-  },
-  {
-   "id": "m086",
-   "name_zh": "肥角锹甲",
-   "aliases": [],
-   "tags": [
-    "昆虫"
-   ],
-   "sell_price": 16,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://petitplanetguide.net/creatures/dark-stag-beetle",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "英文名Dark Stag Beetle（Aegus laevicollis formosae，与GameWith学名一致）；1★16 / 2★18 / 3★21，取1★"
-   ]
-  },
-  {
-   "id": "m087",
-   "name_zh": "胜利黎明蟹",
-   "aliases": [],
-   "tags": [
-    "海鲜"
-   ],
-   "sell_price": 22,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://gamenavi.net/petit-planet/items/creatures/moon-crab/",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "英文名Moon Crab（Matuta victor，与BWiki学名一致）；GameNavi 1★22 / 2★24 / 3★29，取1★"
-   ]
-  },
-  {
-   "id": "m088",
-   "name_zh": "芦苇",
-   "aliases": [],
-   "tags": [
-    "杂物"
-   ],
-   "sell_price": 1,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E8%8A%A6%E8%8B%87",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki：重要物品（制作长生书材料），售价1"
-   ]
-  },
-  {
-   "id": "m089",
-   "name_zh": "蓝白百子莲",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m090",
-   "name_zh": "蓝百子莲",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m091",
-   "name_zh": "铁矿石",
-   "aliases": [],
-   "tags": [
-    "矿石"
-   ],
-   "sell_price": 20,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m092",
-   "name_zh": "银杏木",
-   "aliases": [],
-   "tags": [
-    "木材"
-   ],
-   "sell_price": 5,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m093",
-   "name_zh": "陨星矿石",
-   "aliases": [],
-   "tags": [
-    "矿石"
-   ],
-   "sell_price": 20,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m094",
-   "name_zh": "雀黄朱顶红",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m095",
-   "name_zh": "雪晶",
-   "aliases": [],
-   "tags": [
-    "矿石",
-    "杂物"
-   ],
-   "sell_price": 10,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  },
-  {
-   "id": "m096",
-   "name_zh": "雾绒紫罗兰",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 240,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m097",
-   "name_zh": "霞粉大花马齿苋",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 240,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m098",
-   "name_zh": "青夏朱顶红",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m099",
-   "name_zh": "青夏雏菊",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m100",
-   "name_zh": "青带凤蝶",
-   "aliases": [],
-   "tags": [
-    "昆虫"
-   ],
-   "sell_price": 35,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，1★基础价"
-   ]
-  },
-  {
-   "id": "m101",
-   "name_zh": "青风铃草",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m102",
-   "name_zh": "食蚊鱼",
-   "aliases": [],
-   "tags": [
-    "鱼"
-   ],
-   "sell_price": 15,
-   "price_kind": "star_scaled",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://gamenavi.net/zh/petit-planet/items/creatures/mosquitofish/",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "GameNavi：1★15 / 2★16 / 3★19，取1★"
-   ]
-  },
-  {
-   "id": "m103",
-   "name_zh": "香槟美人蕉",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 240,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m104",
-   "name_zh": "鹅黄紫罗兰",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 12,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m105",
-   "name_zh": "黄向日葵",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m106",
-   "name_zh": "黄小丽花",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m107",
-   "name_zh": "黄风铃草",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 2,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m108",
-   "name_zh": "黑绒月季",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m109",
-   "name_zh": "黑绒百合",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m110",
-   "name_zh": "黑绒百子莲",
-   "aliases": [],
-   "tags": [
-    "花卉"
-   ],
-   "sell_price": 48,
-   "price_kind": "flower_tier",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
-   ]
-  },
-  {
-   "id": "m111",
-   "name_zh": "龙血树木",
-   "aliases": [],
-   "tags": [
-    "木材"
-   ],
-   "sell_price": 5,
-   "price_kind": "fixed",
-   "provenance": [
-    {
-     "source": "见 source_url",
-     "url": "research/2026-12-19-data-audit.md",
-     "date": "2026-12-18"
-    }
-   ],
-   "notes": [
-    "审计已核，直接采用"
-   ]
-  }
- ]
+  "meta": {
+    "generated": "2026-12-18",
+    "game_version": "1.0.0",
+    "sources": [
+      "https://gamesdb.gg/petit-planet/zh/recipes",
+      "https://mumu-petitplanet.com/furniture/"
+    ],
+    "counts": {
+      "furniture": 319,
+      "materials": 111,
+      "normal": 295,
+      "with_sell_price": 305,
+      "materials_missing_price": [
+        "特用萤石"
+      ]
+    }
+  },
+  "materials": [
+    {
+      "id": "m001",
+      "name_zh": "仙人掌纤维",
+      "aliases": [],
+      "tags": [
+        "杂物"
+      ],
+      "sell_price": 5,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Cactus Fiber"
+    },
+    {
+      "id": "m002",
+      "name_zh": "卷心菜",
+      "aliases": [],
+      "tags": [
+        "作物"
+      ],
+      "sell_price": 24,
+      "price_kind": "market_variable",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E5%8D%B7%E5%BF%83%E8%8F%9C",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki基础售价24；作物另有菜市浮动收购价，此为基础价"
+      ],
+      "name_en": "Cabbage"
+    },
+    {
+      "id": "m003",
+      "name_zh": "原木",
+      "aliases": [],
+      "tags": [
+        "木材"
+      ],
+      "sell_price": 5,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Raw Timber"
+    },
+    {
+      "id": "m004",
+      "name_zh": "堇紫雏菊",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Violet Daisy"
+    },
+    {
+      "id": "m005",
+      "name_zh": "大黑鳃金龟",
+      "aliases": [],
+      "tags": [
+        "昆虫"
+      ],
+      "sell_price": 18,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://gamenavi.net/zh/petit-planet/items/creatures/black-chafer-beetle/",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "GameNavi：1★18 / 2★20 / 3★23，取1★；该页标注Final Beta价格、正式版未核实"
+      ],
+      "name_en": "Black Chafer Beetle"
+    },
+    {
+      "id": "m006",
+      "name_zh": "奇异小麦",
+      "aliases": [],
+      "tags": [
+        "作物"
+      ],
+      "sell_price": 25,
+      "price_kind": "market_variable",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选基础售价25；作物另有菜市浮动收购价，此为基础价"
+      ],
+      "name_en": "Strange Wheat"
+    },
+    {
+      "id": "m007",
+      "name_zh": "奶桃冰凌花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Blush Winter Adonis"
+    },
+    {
+      "id": "m008",
+      "name_zh": "奶桃大花马齿苋",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Blush Moss Rose"
+    },
+    {
+      "id": "m009",
+      "name_zh": "奶桃小丽花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Blush Dwarf Dahlia"
+    },
+    {
+      "id": "m010",
+      "name_zh": "奶桃帝王花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Blush King Protea"
+    },
+    {
+      "id": "m011",
+      "name_zh": "奶桃朱顶红",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Blush Amaryllis"
+    },
+    {
+      "id": "m012",
+      "name_zh": "奶桃百子莲",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Blush Agapanthus"
+    },
+    {
+      "id": "m013",
+      "name_zh": "奶桃美人蕉",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Blush Canna"
+    },
+    {
+      "id": "m014",
+      "name_zh": "奶黄冰凌花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Cream Winter Adonis"
+    },
+    {
+      "id": "m015",
+      "name_zh": "奶黄向日葵",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Cream Sunflower"
+    },
+    {
+      "id": "m016",
+      "name_zh": "奶黄小丽花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Cream Dwarf Dahlia"
+    },
+    {
+      "id": "m017",
+      "name_zh": "奶黄月季",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Cream Mooncycle Rose"
+    },
+    {
+      "id": "m018",
+      "name_zh": "嫣夜紫罗兰",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Twilight Stock"
+    },
+    {
+      "id": "m019",
+      "name_zh": "嫣紫小丽花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Amethyst Dwarf Dahlia"
+    },
+    {
+      "id": "m020",
+      "name_zh": "嫣红大花马齿苋",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Fuchsia Moss Rose"
+    },
+    {
+      "id": "m021",
+      "name_zh": "嫣红紫罗兰",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Fuchsia Stock"
+    },
+    {
+      "id": "m022",
+      "name_zh": "寒松木",
+      "aliases": [],
+      "tags": [
+        "木材"
+      ],
+      "sell_price": 2,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Frostpine Wood"
+    },
+    {
+      "id": "m023",
+      "name_zh": "寒霜冰凌花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 240,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Frostwhite Winter Adonis"
+    },
+    {
+      "id": "m024",
+      "name_zh": "小麦",
+      "aliases": [],
+      "tags": [
+        "作物"
+      ],
+      "sell_price": 12,
+      "price_kind": "market_variable",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选基础售价12；作物另有菜市浮动收购价，此为基础价"
+      ],
+      "name_en": "Wheat"
+    },
+    {
+      "id": "m025",
+      "name_zh": "弧丽金龟",
+      "aliases": [],
+      "tags": [
+        "昆虫"
+      ],
+      "sell_price": 12,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://gamenavi.net/petit-planet/items/creatures/indigo-beetle/",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "英文名Indigo Beetle（Popillia mutans Newman，与BWiki学名一致）；1★12 / 2★13 / 3★16，取1★；旧版16/18/21已变更"
+      ],
+      "name_en": "Indigo Beetle"
+    },
+    {
+      "id": "m026",
+      "name_zh": "报喜斑粉蝶",
+      "aliases": [],
+      "tags": [
+        "昆虫"
+      ],
+      "sell_price": 13,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，1★基础价"
+      ],
+      "name_en": "Redbase Jezebel"
+    },
+    {
+      "id": "m027",
+      "name_zh": "摇蓝百子莲",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Baby Blue Agapanthus"
+    },
+    {
+      "id": "m028",
+      "name_zh": "新春红包封面",
+      "aliases": [],
+      "tags": [
+        "杂物"
+      ],
+      "sell_price": 5,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Spring Revel Red Envelope Cover"
+    },
+    {
+      "id": "m029",
+      "name_zh": "星什紫罗兰",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 240,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Nightstar Stock"
+    },
+    {
+      "id": "m030",
+      "name_zh": "星漫风铃草",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 240,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Starlace Bellflower"
+    },
+    {
+      "id": "m031",
+      "name_zh": "朝颜矮牵牛",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页搜索索引片段显示售价12；当前页面抓取未含矮牵牛组"
+      ],
+      "name_en": "Dawn Petunia"
+    },
+    {
+      "id": "m032",
+      "name_zh": "朱砂矿石",
+      "aliases": [],
+      "tags": [
+        "矿石",
+        "杂物"
+      ],
+      "sell_price": 1,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%B6%88%E8%80%97%E5%93%81%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki消耗品筛选：重要物品，完成相关备忘事项获得，售价1"
+      ],
+      "name_en": "Cinnabar Ore"
+    },
+    {
+      "id": "m033",
+      "name_zh": "杂草",
+      "aliases": [],
+      "tags": [
+        "杂物"
+      ],
+      "sell_price": 1,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Wildgrass"
+    },
+    {
+      "id": "m034",
+      "name_zh": "杉木",
+      "aliases": [],
+      "tags": [
+        "木材"
+      ],
+      "sell_price": 5,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Fir Wood"
+    },
+    {
+      "id": "m035",
+      "name_zh": "松枝",
+      "aliases": [],
+      "tags": [
+        "杂物"
+      ],
+      "sell_price": 1,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%9D%BE%E6%9E%9D",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki：重要物品（制作长生书材料），售价1"
+      ],
+      "name_en": "Pine Branch"
+    },
+    {
+      "id": "m036",
+      "name_zh": "树胶",
+      "aliases": [],
+      "tags": [
+        "杂物"
+      ],
+      "sell_price": 20,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Tree Sap"
+    },
+    {
+      "id": "m037",
+      "name_zh": "步甲虫",
+      "aliases": [],
+      "tags": [
+        "昆虫"
+      ],
+      "sell_price": 15,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://gamenavi.net/petit-planet/items/creatures/ground-beetle/",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "英文名Ground Beetle（Chlaenius spoliatus）；1★15 / 2★17 / 3★19，取1★"
+      ],
+      "name_en": "Ground Beetle"
+    },
+    {
+      "id": "m038",
+      "name_zh": "气步甲",
+      "aliases": [],
+      "tags": [
+        "昆虫"
+      ],
+      "sell_price": 37,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://gamenavi.net/petit-planet/items/creatures/bombardier-beetle/",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "英文名Bombardier Beetle；1★37 / 2★41 / 3★48，取1★"
+      ],
+      "name_en": "Bombardier Beetle"
+    },
+    {
+      "id": "m039",
+      "name_zh": "流金石",
+      "aliases": [],
+      "tags": [
+        "矿石"
+      ],
+      "sell_price": 150,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Goldflux Ore"
+    },
+    {
+      "id": "m040",
+      "name_zh": "浅粉风铃草",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Coral Bellflower"
+    },
+    {
+      "id": "m041",
+      "name_zh": "浅紫矮牵牛",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页搜索索引片段显示售价12；当前页面抓取未含矮牵牛组"
+      ],
+      "name_en": "Lavender Petunia"
+    },
+    {
+      "id": "m042",
+      "name_zh": "浅蓝冰凌花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Sky Blue Winter Adonis"
+    },
+    {
+      "id": "m043",
+      "name_zh": "浅蓝矮牵牛",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%B5%85%E8%93%9D%E7%9F%AE%E7%89%B5%E7%89%9B",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页当前抓取未含矮牵牛组，售价取BWiki单品页（收藏+20）"
+      ],
+      "name_en": "Sky Blue Petunia"
+    },
+    {
+      "id": "m044",
+      "name_zh": "淡粉向日葵",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Pastel Pink Sunflower"
+    },
+    {
+      "id": "m045",
+      "name_zh": "淡粉小丽花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Pastel Pink Dwarf Dahlia"
+    },
+    {
+      "id": "m046",
+      "name_zh": "淡粉雏菊",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Pastel Pink Daisy"
+    },
+    {
+      "id": "m047",
+      "name_zh": "淡蓝风铃草",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Sky Blue Bellflower"
+    },
+    {
+      "id": "m048",
+      "name_zh": "灿黄百合",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Golden Yellow Lily"
+    },
+    {
+      "id": "m049",
+      "name_zh": "炽橙向日葵",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Tangerine Sunflower"
+    },
+    {
+      "id": "m050",
+      "name_zh": "炽橙大花马齿苋",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Tangerine Moss Rose"
+    },
+    {
+      "id": "m051",
+      "name_zh": "炽金美人蕉",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Saffron Canna"
+    },
+    {
+      "id": "m052",
+      "name_zh": "炽霞帝王花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Sunset King Protea"
+    },
+    {
+      "id": "m053",
+      "name_zh": "热木",
+      "aliases": [],
+      "tags": [
+        "木材"
+      ],
+      "sell_price": 5,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Flamewood"
+    },
+    {
+      "id": "m054",
+      "name_zh": "特用萤石",
+      "aliases": [],
+      "tags": [
+        "矿石",
+        "杂物"
+      ],
+      "sell_price": null,
+      "price_kind": "unsellable",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E7%89%B9%E7%94%A8%E8%90%A4%E7%9F%B3",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "未核到售价：BWiki条目为重要物品且无售价字段，疑似任务物品不可直卖；故null，不编造"
+      ],
+      "name_en": "Special Fluorite"
+    },
+    {
+      "id": "m055",
+      "name_zh": "猴面包木",
+      "aliases": [],
+      "tags": [
+        "木材"
+      ],
+      "sell_price": 5,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Baobab Wood"
+    },
+    {
+      "id": "m056",
+      "name_zh": "玉金美人蕉",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Jade Gold Canna"
+    },
+    {
+      "id": "m057",
+      "name_zh": "珊瑚枝",
+      "aliases": [],
+      "tags": [
+        "杂物",
+        "海鲜"
+      ],
+      "sell_price": 4,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E7%8F%8A%E7%91%9A%E6%9E%9D",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki：沙滩拾取物，售价4"
+      ],
+      "name_en": "Coral Branch"
+    },
+    {
+      "id": "m058",
+      "name_zh": "琉璃小灰蝶",
+      "aliases": [],
+      "tags": [
+        "昆虫"
+      ],
+      "sell_price": 37,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://gamenavi.net/petit-planet/items/creatures/azure-metallic-hedge-blue/",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "结论：37=1★、41=2★、48=3★（最高价），两口径不矛盾，取1★37；petitplanetcalc亦标注48为最高卖价"
+      ],
+      "name_en": "Azure Metallic Hedge Blue"
+    },
+    {
+      "id": "m059",
+      "name_zh": "瑰茶帝王花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Russet King Protea"
+    },
+    {
+      "id": "m060",
+      "name_zh": "甘薯龟花金虫",
+      "aliases": [],
+      "tags": [
+        "昆虫"
+      ],
+      "sell_price": 37,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://gamenavi.net/zh/petit-planet/items/creatures/green-tortoise-beetle/",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "GameNavi：1★37 / 2★41 / 3★48，取1★；该页标注Final Beta价格、正式版未核实"
+      ],
+      "name_en": "Green Tortoise Beetle"
+    },
+    {
+      "id": "m061",
+      "name_zh": "白冰凌花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "White Winter Adonis"
+    },
+    {
+      "id": "m062",
+      "name_zh": "白朱顶红",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "White Amaryllis"
+    },
+    {
+      "id": "m063",
+      "name_zh": "白百合",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "White Lily"
+    },
+    {
+      "id": "m064",
+      "name_zh": "白矮牵牛",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E7%99%BD%E7%9F%AE%E7%89%B5%E7%89%9B",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页当前抓取未含矮牵牛组，售价取BWiki单品页（收藏+5）"
+      ],
+      "name_en": "White Petunia"
+    },
+    {
+      "id": "m065",
+      "name_zh": "白雏菊",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "White Daisy"
+    },
+    {
+      "id": "m066",
+      "name_zh": "白风铃草",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "White Bellflower"
+    },
+    {
+      "id": "m067",
+      "name_zh": "石英",
+      "aliases": [],
+      "tags": [
+        "矿石"
+      ],
+      "sell_price": 20,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Quartz"
+    },
+    {
+      "id": "m068",
+      "name_zh": "碎木",
+      "aliases": [],
+      "tags": [
+        "木材"
+      ],
+      "sell_price": 2,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Broken Wood"
+    },
+    {
+      "id": "m069",
+      "name_zh": "碎石",
+      "aliases": [],
+      "tags": [
+        "矿石"
+      ],
+      "sell_price": 3,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Stone"
+    },
+    {
+      "id": "m070",
+      "name_zh": "碎贝壳",
+      "aliases": [],
+      "tags": [
+        "杂物",
+        "海鲜"
+      ],
+      "sell_price": 4,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E7%A2%8E%E8%B4%9D%E5%A3%B3",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki：沙滩拾取物，售价4"
+      ],
+      "name_en": "Broken Seashell"
+    },
+    {
+      "id": "m071",
+      "name_zh": "竹子",
+      "aliases": [],
+      "tags": [
+        "木材"
+      ],
+      "sell_price": 5,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Bamboo Log"
+    },
+    {
+      "id": "m072",
+      "name_zh": "粉月季",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Pink Mooncycle Rose"
+    },
+    {
+      "id": "m073",
+      "name_zh": "粉紫罗兰",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Pink Stock"
+    },
+    {
+      "id": "m074",
+      "name_zh": "紫大花马齿苋",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Purple Moss Rose"
+    },
+    {
+      "id": "m075",
+      "name_zh": "紫帝王花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Purple King Protea"
+    },
+    {
+      "id": "m076",
+      "name_zh": "紫罗兰",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Purple Stock"
+    },
+    {
+      "id": "m077",
+      "name_zh": "紫霞月季",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Mauve Mooncycle Rose"
+    },
+    {
+      "id": "m078",
+      "name_zh": "紫霞百合",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Mauve Lily"
+    },
+    {
+      "id": "m079",
+      "name_zh": "红美人蕉",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Red Canna"
+    },
+    {
+      "id": "m080",
+      "name_zh": "红裙伪珍蛱蝶",
+      "aliases": [],
+      "tags": [
+        "昆虫"
+      ],
+      "sell_price": 45,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://petitplanetguide.net/creatures/red-false-acraea",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "英文名Red False Acraea（Pseudacraea clarki，与BWiki学名一致）；1★45 / 2★50 / 3★58，取1★"
+      ],
+      "name_en": "Red False Acraea"
+    },
+    {
+      "id": "m081",
+      "name_zh": "纯净雪花",
+      "aliases": [],
+      "tags": [
+        "杂物"
+      ],
+      "sell_price": 50,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Pure Snowflake"
+    },
+    {
+      "id": "m082",
+      "name_zh": "绮霞大花马齿苋",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 240,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Amberglow Moss Rose"
+    },
+    {
+      "id": "m083",
+      "name_zh": "绯粉风铃草",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Rose Pink Bellflower"
+    },
+    {
+      "id": "m084",
+      "name_zh": "绿向日葵",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Green Sunflower"
+    },
+    {
+      "id": "m085",
+      "name_zh": "罗非鱼",
+      "aliases": [],
+      "tags": [
+        "鱼"
+      ],
+      "sell_price": 14,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://gamenavi.net/zh/petit-planet/items/creatures/fish/",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "GameNavi：1★14 / 2★15 / 3★18，取1★"
+      ],
+      "name_en": "Black Tilapia"
+    },
+    {
+      "id": "m086",
+      "name_zh": "肥角锹甲",
+      "aliases": [],
+      "tags": [
+        "昆虫"
+      ],
+      "sell_price": 16,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://petitplanetguide.net/creatures/dark-stag-beetle",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "英文名Dark Stag Beetle（Aegus laevicollis formosae，与GameWith学名一致）；1★16 / 2★18 / 3★21，取1★"
+      ],
+      "name_en": "Dark Stag Beetle"
+    },
+    {
+      "id": "m087",
+      "name_zh": "胜利黎明蟹",
+      "aliases": [],
+      "tags": [
+        "海鲜"
+      ],
+      "sell_price": 22,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://gamenavi.net/petit-planet/items/creatures/moon-crab/",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "英文名Moon Crab（Matuta victor，与BWiki学名一致）；GameNavi 1★22 / 2★24 / 3★29，取1★"
+      ],
+      "name_en": "Moon Crab"
+    },
+    {
+      "id": "m088",
+      "name_zh": "芦苇",
+      "aliases": [],
+      "tags": [
+        "杂物"
+      ],
+      "sell_price": 1,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E8%8A%A6%E8%8B%87",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki：重要物品（制作长生书材料），售价1"
+      ],
+      "name_en": "Reed"
+    },
+    {
+      "id": "m089",
+      "name_zh": "蓝白百子莲",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Blue Ice Agapanthus"
+    },
+    {
+      "id": "m090",
+      "name_zh": "蓝百子莲",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Blue Agapanthus"
+    },
+    {
+      "id": "m091",
+      "name_zh": "铁矿石",
+      "aliases": [],
+      "tags": [
+        "矿石"
+      ],
+      "sell_price": 20,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Iron Ore"
+    },
+    {
+      "id": "m092",
+      "name_zh": "银杏木",
+      "aliases": [],
+      "tags": [
+        "木材"
+      ],
+      "sell_price": 5,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Ginkgo Wood"
+    },
+    {
+      "id": "m093",
+      "name_zh": "陨星矿石",
+      "aliases": [],
+      "tags": [
+        "矿石"
+      ],
+      "sell_price": 20,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Meteorite Ore"
+    },
+    {
+      "id": "m094",
+      "name_zh": "雀黄朱顶红",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Canary Amaryllis"
+    },
+    {
+      "id": "m095",
+      "name_zh": "雪晶",
+      "aliases": [],
+      "tags": [
+        "矿石",
+        "杂物"
+      ],
+      "sell_price": 10,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Snow Crystal"
+    },
+    {
+      "id": "m096",
+      "name_zh": "雾绒紫罗兰",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 240,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Dusty Stock"
+    },
+    {
+      "id": "m097",
+      "name_zh": "霞粉大花马齿苋",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 240,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Alpenglow Moss Rose"
+    },
+    {
+      "id": "m098",
+      "name_zh": "青夏朱顶红",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Lime Amaryllis"
+    },
+    {
+      "id": "m099",
+      "name_zh": "青夏雏菊",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Lime Daisy"
+    },
+    {
+      "id": "m100",
+      "name_zh": "青带凤蝶",
+      "aliases": [],
+      "tags": [
+        "昆虫"
+      ],
+      "sell_price": 35,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，1★基础价"
+      ],
+      "name_en": "Common Bluebottle"
+    },
+    {
+      "id": "m101",
+      "name_zh": "青风铃草",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Teal Bellflower"
+    },
+    {
+      "id": "m102",
+      "name_zh": "食蚊鱼",
+      "aliases": [],
+      "tags": [
+        "鱼"
+      ],
+      "sell_price": 15,
+      "price_kind": "star_scaled",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://gamenavi.net/zh/petit-planet/items/creatures/mosquitofish/",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "GameNavi：1★15 / 2★16 / 3★19，取1★"
+      ],
+      "name_en": "Mosquitofish"
+    },
+    {
+      "id": "m103",
+      "name_zh": "香槟美人蕉",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 240,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Champagne Canna"
+    },
+    {
+      "id": "m104",
+      "name_zh": "鹅黄紫罗兰",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 12,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Primrose Stock"
+    },
+    {
+      "id": "m105",
+      "name_zh": "黄向日葵",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Yellow Sunflower"
+    },
+    {
+      "id": "m106",
+      "name_zh": "黄小丽花",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Yellow Dwarf Dahlia"
+    },
+    {
+      "id": "m107",
+      "name_zh": "黄风铃草",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 2,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Yellow Bellflower"
+    },
+    {
+      "id": "m108",
+      "name_zh": "黑绒月季",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Black Velvet Mooncycle Rose"
+    },
+    {
+      "id": "m109",
+      "name_zh": "黑绒百合",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Black Velvet Lily"
+    },
+    {
+      "id": "m110",
+      "name_zh": "黑绒百子莲",
+      "aliases": [],
+      "tags": [
+        "花卉"
+      ],
+      "sell_price": 48,
+      "price_kind": "flower_tier",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "https://wiki.biligame.com/xbgd/%E6%A4%8D%E7%89%A9%E7%AD%9B%E9%80%89",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "BWiki植物筛选页售价列；档位按Ask Petit Planet品质表映射"
+      ],
+      "name_en": "Black Velvet Agapanthus"
+    },
+    {
+      "id": "m111",
+      "name_zh": "龙血树木",
+      "aliases": [],
+      "tags": [
+        "木材"
+      ],
+      "sell_price": 5,
+      "price_kind": "fixed",
+      "provenance": [
+        {
+          "source": "见 source_url",
+          "url": "research/2026-12-19-data-audit.md",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": [
+        "审计已核，直接采用"
+      ],
+      "name_en": "Dracaena Wood"
+    }
+  ]
 }

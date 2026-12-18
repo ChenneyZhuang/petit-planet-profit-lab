@@ -3,7 +3,13 @@
     isEn: function () { return false; },
     t: function (z) { return z; },
     onChange: function () {},
-    KIND_EN: {}, TOOL_EN: {}, QUALITY_EN: {}
+    KIND_EN: {}, TOOL_EN: {}, QUALITY_EN: {},
+    itemName: function (o) { return (o && o.name_zh) || ""; },
+    ingName: function (z) { return z || ""; },
+    tag: function (z) { return z || ""; },
+    unlock: function (z) { return z || ""; },
+    buff: function (z) { return z || ""; },
+    slot: function (z) { return z || ""; }
   };
   var data = window.PP_COOKING || { recipes: [], ingredients: [], meta: {} };
   var $ = function (id) { return document.getElementById(id); };
@@ -97,11 +103,41 @@
     return p;
   }
   Object.keys(tools).sort().forEach(function (t) {
-    var o = document.createElement("option"); o.value = t; o.textContent = t; $("ctool").appendChild(o);
+    var o = document.createElement("option"); o.value = t; o.textContent = I.isEn() ? (I.TOOL_EN[t] || t) : t; $("ctool").appendChild(o);
   });
-  Object.keys(mats).sort().forEach(function (m) {
-    var o = document.createElement("option"); o.value = m; $("cmatList").appendChild(o);
+  var cmatResolve = {};
+  Object.keys(mats).forEach(function (m) {
+    cmatResolve[m] = m;
+    var disp = ingByName[m] ? I.ingName(m) : (slotTagSet[m] ? I.tag(m) : I.slot(m));
+    if (disp) cmatResolve[disp.toLowerCase()] = m;
+    if (ingByName[m] && ingByName[m].name_en) cmatResolve[ingByName[m].name_en.toLowerCase()] = m;
   });
+  function displayCMat(m) {
+    if (!I.isEn()) return m;
+    if (ingByName[m]) return I.ingName(m);
+    if (slotTagSet[m]) return I.tag(m);
+    var sl = I.slot(m);
+    return sl !== m ? sl : I.ingName(m);
+  }
+  function syncLocalizedControls() {
+    if ($("ctool") && $("ctool").querySelectorAll) {
+      Array.prototype.forEach.call($("ctool").querySelectorAll("option"), function (o) {
+        if (o.value) o.textContent = I.isEn() ? (I.TOOL_EN[o.value] || o.value) : o.value;
+      });
+    }
+    if ($("cmatList")) {
+      var sorted = Object.keys(mats).sort(function (a, b) {
+        return I.isEn() ? displayCMat(a).localeCompare(displayCMat(b), "en") : a.localeCompare(b, "zh");
+      });
+      $("cmatList").innerHTML = "";
+      sorted.forEach(function (m) {
+        var o = document.createElement("option");
+        o.value = displayCMat(m);
+        $("cmatList").appendChild(o);
+      });
+    }
+  }
+  syncLocalizedControls();
 
   function readURL() {
     var p = new URLSearchParams(location.search);
@@ -163,8 +199,9 @@
 
   function renderChips() {
     $("cmatChips").innerHTML = state.mats.map(function (m) {
-      return '<span class="chip">' + esc(m) + ' <button data-remove="' + esc(m) +
-        '" title="移除" aria-label="移除食材 ' + esc(m) + '">×</button></span>';
+      var lbl = displayCMat(m);
+      return '<span class="chip">' + esc(lbl) + ' <button data-remove="' + esc(m) +
+        '" title="' + I.t("移除", "Remove") + '" aria-label="' + I.t("移除食材 ", "Remove ") + esc(lbl) + '">×</button></span>';
     }).join("");
   }
 
@@ -234,11 +271,14 @@
         }
       }
       if (q) {
-        var text = [r.name_zh, r.tool, r.unlock, r.buff, r.quality, x.slotText,
-          KIND[r.kind] || "", x.hasShop ? "含商店食材 商店食材" : ""]
-          .concat(r.aliases || []).concat(x.comboNames).concat(r.slot_tags || [])
-          .concat((r.provenance || []).map(function (pr) { return pr.source; })).join(" ");
-        var tokens = q.split(/\s+/).filter(Boolean);
+        var text = [r.name_zh, r.name_en, r.tool, I.TOOL_EN[r.tool] || "", r.unlock, I.unlock(r.unlock),
+          r.buff, I.buff(r.buff), r.quality, I.QUALITY_EN[r.quality] || "", x.slotText,
+          (r.slots || []).map(I.slot).join(" + "), KIND[r.kind] || "", I.KIND_EN[r.kind] || "",
+          x.hasShop ? "含商店食材 商店食材 shop item" : ""]
+          .concat(r.aliases || []).concat(x.comboNames).concat(x.comboNames.map(I.ingName))
+          .concat(r.slot_tags || []).concat((r.slot_tags || []).map(I.tag))
+          .concat((r.provenance || []).map(function (pr) { return pr.source; })).join(" ").toLowerCase();
+        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean);
         if (!tokens.every(function (t) { return text.indexOf(t) >= 0; })) return false;
       }
       return true;
@@ -314,7 +354,7 @@
         bv = bv == null ? null : Math.round(bv * 10000);
       }
       if (av == null && bv == null)
-        return a.r.name_zh.localeCompare(b.r.name_zh, "zh");
+        return I.isEn() ? I.itemName(a.r).localeCompare(I.itemName(b.r), "en") : a.r.name_zh.localeCompare(b.r.name_zh, "zh");
       if (av == null) return 1;
       if (bv == null) return -1;
       var d = state.desc ? bv - av : av - bv;
@@ -325,9 +365,10 @@
         var dd = state.desc ? b.diff - a.diff : a.diff - b.diff;
         if (dd !== 0) return dd;
       }
-      return a.r.name_zh.localeCompare(b.r.name_zh, "zh");
+      return I.isEn() ? I.itemName(a.r).localeCompare(I.itemName(b.r), "en") : a.r.name_zh.localeCompare(b.r.name_zh, "zh");
     });
 
+    var joiner = I.t("、", ", ");
     $("ccount").textContent = I.isEn()
       ? ("Showing " + list.length + " dishes · Proficiency ×" + (mult / 100) + " · Star Order " + starTotal + " Dough")
       : ("当前显示 " + list.length + " 道 · 熟练度倍率 ×" + (mult / 100) + " · 星订单按 " + starTotal + " 碎钱计");
@@ -335,8 +376,8 @@
       var r = y.r, x = y.x;
       var combo = (y.activeCombo || []).map(function (c) {
         return '<button type="button" class="mat-link" data-lookup-ing="' + esc(c.name) + '">' +
-          esc(c.name) + "</button>" + (c.base_price != null ? "(" + c.base_price + ")" : "");
-      }).join("、") || "—";
+          esc(I.ingName(c.name)) + "</button>" + (c.base_price != null ? "(" + c.base_price + ")" : "");
+      }).join(joiner) || "—";
       if (y.isCustomTrial) combo += ' <span class="alias">' + I.t("（按所选试算）", " (Selected trial)") + "</span>";
       var fmt = function (v) {
         if (v == null) return "—";
@@ -348,9 +389,10 @@
       if (x.hasShop) badge += ' <span class="badge">' + I.t("含商店食材⚠", "Shop Item⚠") + "</span>";
       if (r.quality) badge += ' <span class="badge normal">' + esc(I.isEn() ? (I.QUALITY_EN[r.quality] || r.quality) : r.quality) + "</span>";
       var toolTxt = r.tool ? (I.isEn() ? (I.TOOL_EN[r.tool] || r.tool) : r.tool) : "";
-      return "<tr><td>" + (i + 1) + '</td><td class="name">' + esc(r.name_zh) +
-        (toolTxt ? '<br><span class="alias">' + esc(toolTxt) + (r.unlock ? " · " + esc(r.unlock) : "") + "</span>" : "") + "</td>" +
-        '<td class="mats">' + esc(x.slotText || "—") + "</td>" +
+      var slotDisp = (r.slots || []).map(I.slot).join(" + ") || "—";
+      return "<tr><td>" + (i + 1) + '</td><td class="name">' + esc(I.itemName(r)) +
+        (toolTxt ? '<br><span class="alias">' + esc(toolTxt) + (r.unlock ? " · " + esc(I.unlock(r.unlock)) : "") + "</span>" : "") + "</td>" +
+        '<td class="mats">' + esc(slotDisp) + "</td>" +
         '<td class="mats">' + combo + "</td>" +
         '<td class="num">' + (y.cost == null ? "—" : y.cost) + "</td>" +
         '<td class="num">' + (y.sell == null ? "—" : y.sell) + "</td>" +
@@ -383,15 +425,18 @@
   function addMat(name) {
     name = (name || "").trim();
     if (!name) return;
-    if (!mats[name]) {
+    var resolved = mats[name] ? name : (cmatResolve[name.toLowerCase()] || "");
+    if (!resolved) {
       $("cmatMsg").textContent = ingredientNames[name]
-        ? "「" + name + "」是真实食材，但不在任何菜的槽位/最便宜组合里，当前筛选按最便宜组合算，选下拉里的食材或品类吧。"
-        : "没有「" + name + "」这个食材/品类，从下拉里选一个吧。";
+        ? I.t("「" + name + "」是真实食材，但不在任何菜的槽位/最便宜组合里，当前筛选按最便宜组合算，选下拉里的食材或品类吧。",
+              "\"" + name + "\" is not matched to any dish slot.")
+        : I.t("没有「" + name + "」这个食材/品类，从下拉里选一个吧。",
+              "Unknown ingredient/category \"" + name + "\". Pick one from the dropdown.");
       return;
     }
     state.tag = ""; state.single = false; state.noshop = false;
     $("cmatMsg").textContent = "";
-    if (state.mats.indexOf(name) < 0) state.mats.push(name);
+    if (state.mats.indexOf(resolved) < 0) state.mats.push(resolved);
     $("cmatInput").value = "";
     clearPreset(); render();
   }
@@ -431,7 +476,7 @@
     });
     var meta = I.isEn()
       ? ("Base sell: " + (ing.sell_price != null ? ing.sell_price + " Dough" : "N/A") +
-        ((ing.tags && ing.tags.length) ? " · Tags: " + ing.tags.join(", ") : "") +
+        ((ing.tags && ing.tags.length) ? " · Tags: " + ing.tags.map(I.tag).join(", ") : "") +
         " · Usable in " + uses.length + " dishes (at ×" + (mult / 100) + ")")
       : ("直卖基础价：" + (ing.sell_price != null ? ing.sell_price + " 碎钱" : "未核到") +
         ((ing.tags && ing.tags.length) ? " · 标签：" + ing.tags.join("、") : "") +
@@ -442,12 +487,12 @@
       uses.map(function (u) {
         var r = u.r;
         var diffHtml = u.diff == null ? "—" : '<span class="' + (u.diff >= 0 ? "diff-pos" : "diff-neg") + '">' + (u.diff > 0 ? "+" : "") + u.diff + "</span>";
-        return '<tr><td class="name">' + esc(r.name_zh) + '</td><td class="mats">' + esc((r.slots || []).join(" + ")) +
+        return '<tr><td class="name">' + esc(I.itemName(r)) + '</td><td class="mats">' + esc((r.slots || []).map(I.slot).join(" + ")) +
           '</td><td class="num">' + (u.cost == null ? "—" : u.cost) + '</td><td class="num">' + (u.sell == null ? "—" : u.sell) +
           '</td><td class="num">' + diffHtml + '</td><td><span class="badge normal">' +
           (u.direct ? I.t("最便宜组合", "Cheapest Combo") : I.t("槽位兼容", "Slot Match")) + '</span></td></tr>';
       }).join("") + "</tbody></table>";
-    window.PP_OPEN_LOOKUP(I.t("🥘 食材用途反查 · ", "🥘 Ingredient Lookup · ") + ingName, meta, body);
+    window.PP_OPEN_LOOKUP(I.t("🥘 食材用途反查 · ", "🥘 Ingredient Lookup · ") + I.ingName(ingName), meta, body);
   });
   $("cmatMode").addEventListener("change", function () {
     state.mode = $("cmatMode").value; clearPreset(); render();
@@ -546,6 +591,7 @@
   }
   I.onChange(function () {
     $("cdir").textContent = state.desc ? I.t("↓ 高→低", "↓ High→Low") : I.t("↑ 低→高", "↑ Low→High");
+    syncLocalizedControls();
     setTab(!$("cookingMain").hidden);
   });
 })();

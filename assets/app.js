@@ -3,15 +3,29 @@
     isEn: function () { return false; },
     t: function (z) { return z; },
     onChange: function () {},
-    AVAIL_EN: {}
+    AVAIL_EN: {},
+    itemName: function (o) { return (o && o.name_zh) || ""; },
+    matName: function (z) { return z || ""; },
+    cat: function (z) { return z || ""; },
+    set: function (z) { return z || ""; },
+    tag: function (z) { return z || ""; },
+    source: function (z) { return z || ""; }
   };
   var data = window.PP_DATA || { materials: [], furniture: [], meta: {} };
   var matById = {}, matByName = {};
   data.materials.forEach(function (m) {
     matById[m.id] = m;
     matByName[m.name_zh] = m;
+    if (m.name_en) {
+      matByName[m.name_en] = m;
+      matByName[m.name_en.toLowerCase()] = m;
+    }
     (m.aliases || []).forEach(function (a) { matByName[a] = m; });
   });
+  function resolveMat(name) {
+    if (!name) return null;
+    return matByName[name] || matByName[name.toLowerCase()] || null;
+  }
 
   var AVAIL = {
     normal: "正常可获得", event: "活动限定", gacha: "唤舟限定",
@@ -127,11 +141,27 @@
     (m.tags || []).forEach(function (t) { tagSet[t] = 1; });
   });
   Object.keys(cats).sort().forEach(function (c) {
-    var o = document.createElement("option"); o.value = c; o.textContent = c; $("category").appendChild(o);
+    var o = document.createElement("option"); o.value = c; o.textContent = I.cat(c); $("category").appendChild(o);
   });
-  Object.keys(matsUsed).sort().forEach(function (c) {
-    var o = document.createElement("option"); o.value = c; $("matList").appendChild(o);
-  });
+  function syncLocalizedControls() {
+    if ($("category") && $("category").querySelectorAll) {
+      Array.prototype.forEach.call($("category").querySelectorAll("option"), function (o) {
+        if (o.value) o.textContent = I.cat(o.value);
+      });
+    }
+    if ($("matList")) {
+      var sortedMats = Object.keys(matsUsed).sort(function (a, b) {
+        return I.isEn() ? I.matName(a).localeCompare(I.matName(b), "en") : a.localeCompare(b, "zh");
+      });
+      $("matList").innerHTML = "";
+      sortedMats.forEach(function (c) {
+        var o = document.createElement("option");
+        o.value = I.isEn() ? I.matName(c) : c;
+        $("matList").appendChild(o);
+      });
+    }
+  }
+  syncLocalizedControls();
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
@@ -150,23 +180,25 @@
     parts.push(I.t("配方：", "Recipe: ") + (has("GamesDB") ? "GamesDB ✓" : "GamesDB ✗"));
     parts.push(I.t("售价：", "Sell: ") + (has("木木") ? I.t("木木 ✓", "Mumu ✓") : I.t("木木 ✗", "Mumu ✗")));
     if (prov.length < 2) parts.push('<span class="badge">' + I.t("单来源", "Single source") + "</span>");
-    if (f.recipe_source) parts.push(I.t("取得：", "Source: ") + esc(f.recipe_source));
+    if (f.recipe_source) parts.push(I.t("取得：", "Source: ") + esc(I.source(f.recipe_source)));
     return parts.join("<br>");
   }
 
   function renderChips() {
     $("matChips").innerHTML = state.mats.map(function (m) {
-      return '<span class="chip">' + esc(m) +
-        ' <button data-remove="' + esc(m) + '" title="移除" aria-label="移除材料 ' +
-        esc(m) + '">×</button></span>';
+      var lbl = I.matName(m);
+      return '<span class="chip">' + esc(lbl) +
+        ' <button data-remove="' + esc(m) + '" title="' + I.t("移除", "Remove") +
+        '" aria-label="' + I.t("移除材料 ", "Remove ") + esc(lbl) + '">×</button></span>';
     }).join("");
   }
   function renderInvChips() {
     if (!$("invChips")) return;
     $("invChips").innerHTML = Object.keys(state.inv).map(function (m) {
-      return '<span class="chip">' + esc(m) + '×' + state.inv[m] +
-        ' <button data-inv-remove="' + esc(m) + '" title="移除" aria-label="移除库存 ' +
-        esc(m) + '">×</button></span>';
+      var lbl = I.matName(m);
+      return '<span class="chip">' + esc(lbl) + '×' + state.inv[m] +
+        ' <button data-inv-remove="' + esc(m) + '" title="' + I.t("移除", "Remove") +
+        '" aria-label="' + I.t("移除库存 ", "Remove stock ") + esc(lbl) + '">×</button></span>';
     }).join("");
   }
 
@@ -202,7 +234,7 @@
     });
     var meta = I.isEn()
       ? ("Direct sell: " + (m.sell_price != null ? m.sell_price + " Dough" : "N/A") +
-        ((m.tags && m.tags.length) ? " · Tags: " + m.tags.join(", ") : "") +
+        ((m.tags && m.tags.length) ? " · Tags: " + m.tags.map(I.tag).join(", ") : "") +
         " · Used in " + uses.length + " recipes (sorted by profit per unit)")
       : ("直卖单价：" + (m.sell_price != null ? m.sell_price + " 碎钱" : "未核到") +
         ((m.tags && m.tags.length) ? " · 分类：" + m.tags.join("、") : "") +
@@ -215,12 +247,12 @@
         var diffHtml = r.diff == null ? "—" : '<span class="' + (r.diff >= 0 ? "diff-pos" : "diff-neg") + '">' + (r.diff > 0 ? "+" : "") + r.diff + "</span>";
         var perHtml = u.perMat == null ? "—" : (Math.round(u.perMat * 100) / 100);
         var avTxt = I.isEn() ? (I.AVAIL_EN[f.availability] || f.availability) : (AVAIL[f.availability] || f.availability);
-        return '<tr><td class="name">' + esc(f.name_zh) + '</td><td class="num">' + u.qty + '</td>' +
+        return '<tr><td class="name">' + esc(I.itemName(f)) + '</td><td class="num">' + u.qty + '</td>' +
           '<td class="num">' + diffHtml + '</td><td class="num">' + perHtml + '</td>' +
           '<td class="num">' + fmtRate(r.rate) + '</td><td><span class="badge' + (f.availability === "normal" ? " normal" : "") + '">' +
           esc(avTxt) + '</span></td></tr>';
       }).join("") + "</tbody></table>";
-    window.PP_OPEN_LOOKUP(I.t("📦 材料用途反查 · ", "📦 Material Lookup · ") + m.name_zh, meta, body);
+    window.PP_OPEN_LOOKUP(I.t("📦 材料用途反查 · ", "📦 Material Lookup · ") + I.matName(m.name_zh), meta, body);
   }
 
   function syncPreset() {
@@ -288,17 +320,18 @@
         var matExtra = [];
         r.matNames.forEach(function (n) {
           var m = matByName[n];
-          if (m) matExtra = matExtra.concat(m.aliases || []).concat(m.tags || []);
+          if (m) matExtra = matExtra.concat(m.name_en ? [m.name_en] : []).concat(m.aliases || []).concat(m.tags || []).concat((m.tags || []).map(I.tag));
         });
         var flags = [];
-        if (r.missing.length) flags.push("材料缺价");
-        if (f.sell_price == null) flags.push("无售价");
-        if (!r.matNames.length) flags.push("无配方");
-        if ((f.provenance || []).length < 2) flags.push("单来源");
-        var hay = [f.name_zh, f.category, f.set, f.recipe_source, AVAIL[f.availability] || ""]
+        if (r.missing.length) flags.push("材料缺价 no price");
+        if (f.sell_price == null) flags.push("无售价 no sell price");
+        if (!r.matNames.length) flags.push("无配方 no recipe");
+        if ((f.provenance || []).length < 2) flags.push("单来源 single source");
+        var hay = [f.name_zh, f.name_en, f.category, I.cat(f.category), f.set, I.set(f.set),
+          f.recipe_source, I.source(f.recipe_source), AVAIL[f.availability] || "", I.AVAIL_EN[f.availability] || ""]
           .concat(f.aliases || []).concat(r.matNames).concat(matExtra).concat(flags)
-          .concat((f.provenance || []).map(function (pr) { return pr.source; })).join(" ");
-        var tokens = q.split(/\s+/).filter(Boolean);
+          .concat((f.provenance || []).map(function (pr) { return pr.source; })).join(" ").toLowerCase();
+        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean);
         if (!tokens.every(function (t) { return hay.indexOf(t) >= 0; })) return false;
       }
       return true;
@@ -313,7 +346,7 @@
         bv = bv == null ? null : Math.round(bv * 10000);
       }
       if (av == null && bv == null)
-        return a.f.name_zh.localeCompare(b.f.name_zh, "zh");
+        return I.isEn() ? I.itemName(a.f).localeCompare(I.itemName(b.f), "en") : a.f.name_zh.localeCompare(b.f.name_zh, "zh");
       if (av == null) return 1;
       if (bv == null) return -1;
       var d = state.desc ? bv - av : av - bv;
@@ -324,17 +357,18 @@
         var dd = state.desc ? b.diff - a.diff : a.diff - b.diff;
         if (dd !== 0) return dd;
       }
-      return a.f.name_zh.localeCompare(b.f.name_zh, "zh");
+      return I.isEn() ? I.itemName(a.f).localeCompare(I.itemName(b.f), "en") : a.f.name_zh.localeCompare(b.f.name_zh, "zh");
     });
 
+    var joiner = I.t("、", ", ");
     $("count").textContent = I.t("当前显示 " + list.length + " 款", "Showing " + list.length + " items");
     $("tbody").innerHTML = list.map(function (r, i) {
       var f = r.f;
       var mats = (f.materials || []).map(function (mm) {
         return '<button type="button" class="mat-link" data-lookup-mat="' + esc(mm.name) + '">' +
-          esc(mm.name) + "</button>×" + mm.qty;
-      }).join("、") || I.t("（配方未核到）", "(Recipe missing)");
-      var alias = (f.aliases && f.aliases.length)
+          esc(I.matName(mm.name)) + "</button>×" + mm.qty;
+      }).join(joiner) || I.t("（配方未核到）", "(Recipe missing)");
+      var alias = (!I.isEn() && f.aliases && f.aliases.length)
         ? ' <span class="alias">（' + esc(f.aliases.join(" / ")) + "）</span>" : "";
       var diff = r.diff == null ? "—"
         : '<span class="' + (r.diff >= 0 ? "diff-pos" : "diff-neg") + '">' +
@@ -342,7 +376,7 @@
       var avLabel = I.isEn() ? (I.AVAIL_EN[f.availability] || f.availability || "Unknown") : (AVAIL[f.availability] || f.availability || "未标注");
       var badge = '<span class="badge' + (f.availability === "normal" ? " normal" : "") + '">' +
         esc(avLabel) + "</span>";
-      if (r.missing.length) badge += ' <span class="badge">' + I.t("材料缺价：", "No price: ") + esc(r.missing.join("、")) + "</span>";
+      if (r.missing.length) badge += ' <span class="badge">' + I.t("材料缺价：", "No price: ") + esc(r.missing.map(I.matName).join(joiner)) + "</span>";
       if (f.sell_price == null) badge += ' <span class="badge">' + I.t("无售价", "No sell price") + "</span>";
       if (!r.matNames.length) badge += ' <span class="badge">' + I.t("无配方", "No recipe") + "</span>";
       var invCell = "";
@@ -354,20 +388,20 @@
           (f.materials || []).forEach(function (mm) {
             var have = state.inv[mm.name] || 0;
             craftCnt = Math.min(craftCnt, Math.floor(have / mm.qty));
-            if (have < mm.qty) missList.push(esc(mm.name) + "×" + (mm.qty - have));
+            if (have < mm.qty) missList.push(esc(I.matName(mm.name)) + "×" + (mm.qty - have));
           });
           if (craftCnt > 0 && isFinite(craftCnt)) {
             var totDiff = r.diff == null ? "" : '<br><span class="' + (r.diff >= 0 ? "diff-pos" : "diff-neg") + '">' +
               (r.diff > 0 ? "+" : "") + (r.diff * craftCnt) + "</span>";
             invCell = '<td class="num">' + craftCnt + I.t(" 件", "x") + totDiff + "</td>";
           } else {
-            invCell = '<td class="num"><span class="alias">' + I.t("缺 ", "Need ") + missList.slice(0, 2).join("、") +
+            invCell = '<td class="num"><span class="alias">' + I.t("缺 ", "Need ") + missList.slice(0, 2).join(joiner) +
               (missList.length > 2 ? "…" : "") + "</span></td>";
           }
         }
       }
-      return "<tr><td>" + (i + 1) + '</td><td class="name">' + esc(f.name_zh) + alias + "</td>" +
-        '<td class="cat">' + esc(f.category || "—") + (f.set ? "<br>" + esc(f.set) : "") + "</td>" +
+      return "<tr><td>" + (i + 1) + '</td><td class="name">' + esc(I.itemName(f)) + alias + "</td>" +
+        '<td class="cat">' + esc(I.cat(f.category) || "—") + (f.set ? "<br>" + esc(I.set(f.set)) : "") + "</td>" +
         '<td class="mats">' + mats + "</td>" +
         '<td class="num">' + (r.cost == null ? "—" : r.cost) + "</td>" +
         '<td class="num">' + (f.sell_price == null ? "—" : f.sell_price) + "</td>" +
@@ -385,11 +419,13 @@
 
     var notes = [];
     if (state.mats.length && state.mode === "only")
-      notes.push(I.t("「只用" + state.mats.join("、") + "」= 配方材料全部来自所选材料。", "Only using: " + state.mats.join(", ") + "."));
-    if (state.tag) notes.push(I.t("「只用" + state.tag + "类」= 所有材料都属于" + state.tag + "大类。", "Category filter: " + state.tag + " only."));
+      notes.push(I.t("「只用" + state.mats.join("、") + "」= 配方材料全部来自所选材料。",
+        "Only using: " + state.mats.map(I.matName).join(", ") + "."));
+    if (state.tag) notes.push(I.t("「只用" + state.tag + "类」= 所有材料都属于" + state.tag + "大类。",
+      "Category filter: " + I.tag(state.tag) + " only."));
     if (state.single) notes.push(I.t("单一材料配方：只消耗一种材料。", "Single-material recipes only."));
     notes.push(I.t("点击任意材料名可反查用途；利润率相同已按差价排序，实际刷钱还要看材料稀缺度与配方是否已解锁。",
-      "Click any material name to reverse-lookup uses. Ties in margin are sorted by profit. Item names are currently shown in original Chinese while EN localization is in progress."));
+      "Click any material name to reverse-lookup uses. Ties in margin are sorted by profit; actual farming efficiency depends on material scarcity and blueprint unlocks."));
     $("note").textContent = notes.join(" ");
     renderChips();
     renderInvChips();
@@ -400,12 +436,14 @@
   function addMaterial(name) {
     name = (name || "").trim();
     if (!name) return;
-    var mat = matByName[name];
+    var mat = resolveMat(name);
     if (!mat) {
       // 输入不存在的材料不生成无效 chip（会筛出 0 条还看不出原因），保留输入并提示
       $("matMsg").textContent = tagSet[name]
-        ? "「" + name + "」是材料大类，点上面的「只用" + name + "类」快捷筛选吧。"
-        : "没有「" + name + "」这种材料，从下拉里选一个吧。";
+        ? I.t("「" + name + "」是材料大类，点上面的「只用" + name + "类」快捷筛选吧。",
+              "\"" + name + "\" is a category—use the preset buttons above.")
+        : I.t("没有「" + name + "」这种材料，从下拉里选一个吧。",
+              "Unknown material \"" + name + "\". Pick one from the dropdown.");
       return;
     }
     // 手动加 chip 时清掉 preset 的 tag/single，避免隐形交集筛选
@@ -468,14 +506,15 @@
   function addInv() {
     if (!$("invMat") || !$("invQty")) return;
     var name = ($("invMat").value || "").trim();
-    var m = matByName[name];
+    var m = resolveMat(name);
     var qty = parseInt($("invQty").value, 10);
     if (!m) {
-      if ($("invMsg")) $("invMsg").textContent = "没有「" + name + "」这种材料，从下拉里选一个吧。";
+      if ($("invMsg")) $("invMsg").textContent = I.t("没有「" + name + "」这种材料，从下拉里选一个吧。",
+        "Unknown material \"" + name + "\". Pick one from the dropdown.");
       return;
     }
     if (!isFinite(qty) || qty <= 0) {
-      if ($("invMsg")) $("invMsg").textContent = "数量请输入大于 0 的整数。";
+      if ($("invMsg")) $("invMsg").textContent = I.t("数量请输入大于 0 的整数。", "Enter a positive integer quantity.");
       return;
     }
     if ($("invMsg")) $("invMsg").textContent = "";
@@ -508,6 +547,7 @@
   render();
   I.onChange(function () {
     $("dir").textContent = state.desc ? I.t("↓ 高→低", "↓ High→Low") : I.t("↑ 低→高", "↑ Low→High");
+    syncLocalizedControls();
     if ($("furnitureMain") && !$("furnitureMain").hidden) updateFurnitureStats();
     render();
   });
